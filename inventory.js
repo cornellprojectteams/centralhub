@@ -31,6 +31,9 @@
   const TEAM_NAME = ADMIN ? '' : String(params.get('team') || '').trim();
   const TEAM_KEY = ADMIN ? '' : String(params.get('key') || '').trim();
   const TEAM_MODE = !!(TEAM_NAME && TEAM_KEY);
+  // Public team pages filter the existing inventory without granting edit access.
+  const SCOPE_TEAM = String(params.get('scopeTeam') || '').trim();
+  const TITLE_SEARCH = params.get('titleOnly') === '1';
   const NEW_DAYS = 30;   // "Recently added" covers this many days
   const LABELS = params.get('labels') === '1';
   const START_ID = String(params.get('item') || '').trim().toUpperCase();
@@ -281,10 +284,11 @@
     { key: 'team', label: 'Team', all: 'All teams' },
     { key: 'loc', label: 'Location', all: 'All locations' },
     { key: 'cat', label: 'Category', all: 'All categories' },
-  ];
+  ].filter(p => !SCOPE_TEAM || p.key !== 'team');
 
   function findItem(id) { return state.items.find((i) => i.id === id) || null; }
   function teamOf(it) { return it.team || SHARED; }
+  function scopedItems() { return SCOPE_TEAM ? state.items.filter(it => teamOf(it) === SCOPE_TEAM) : state.items; }
   function teamLinkOk() { return TEAM_MODE && state.teamOk === true; }
   function photosOn() { return (ADMIN && state.meta.api >= 2) || (teamLinkOk() && state.meta.api >= 4); }
   function canAdd() { return ADMIN || teamLinkOk(); }
@@ -370,7 +374,7 @@
       (EMBED ? '' : '<a class="back-to-admin" href="' + (ADMIN ? 'admin.html#inventory' : 'index.html') + '"><span aria-hidden="true">&larr;</span> ' + (ADMIN ? 'Back to admin' : 'Back to the hub') + '</a>') +
       '<section class="inv-top">' +
         '<div class="inv-head">' +
-          '<div class="inv-title-row"><h1 class="inv-title">' + (TEAM_MODE ? esc(TEAM_NAME) + ' inventory' : 'Tool inventory') + '</h1>' +
+          '<div class="inv-title-row"><h1 class="inv-title">' + (SCOPE_TEAM || TEAM_MODE ? esc(SCOPE_TEAM || TEAM_NAME) + ' inventory' : 'Tool inventory') + '</h1>' +
             (ADMIN ? '<span class="inv-admin-pill">Admin view</span>' : TEAM_MODE ? '<span class="inv-admin-pill is-team">Team link</span>' : '') + '</div>' +
           '<p class="inv-reading" id="inv-reading"></p>' +
         '</div>' +
@@ -384,7 +388,7 @@
       '<div id="inv-notice"></div>' +
       '<div class="inv-controls" id="inv-controls">' +
         '<label class="inv-search">' + icon('<circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>') +
-          '<input type="search" id="inv-q" placeholder="Search tools, IDs, teams or places" autocomplete="off" spellcheck="false" aria-label="Search the inventory">' +
+          '<input type="search" id="inv-q" placeholder="' + (TITLE_SEARCH ? 'Search item titles' : 'Search tools, IDs, teams or places') + '" autocomplete="off" spellcheck="false" aria-label="Search the inventory">' +
           (CAN_HOVER ? '<kbd class="inv-kbd" aria-hidden="true">/</kbd>' : '') +
         '</label>' +
         '<div class="inv-chips" id="inv-chips" role="group" aria-label="Filter by status"></div>' +
@@ -421,7 +425,7 @@
     const el = document.getElementById('inv-reading');
     if (!el) return;
     if (!state.loaded) { el.textContent = state.error ? '' : 'Loading the inventory…'; return; }
-    const live = state.items.filter((it) => look(it).key !== 'retired');
+    const live = scopedItems().filter((it) => look(it).key !== 'retired');
     const tools = live.filter((it) => !it.consumable);
     if (!live.length) { el.textContent = ''; return; }
     const parts = [];
@@ -465,7 +469,7 @@
   function counts() {
     const out = {};
     FILTERS.forEach((f) => { out[f.key] = 0; });
-    state.items.forEach((it) => {
+    scopedItems().forEach((it) => {
       const l = look(it);
       FILTERS.forEach((f) => { if (f.test(it, l)) out[f.key]++; });
     });
@@ -488,7 +492,7 @@
   // Values for a dropdown filter: only what the items use, with how many each.
   function pickOptions(kind) {
     const count = {};
-    state.items.forEach((it) => {
+    scopedItems().forEach((it) => {
       if (look(it).key === 'retired' && state.filter !== 'retired') return;
       const v = kind === 'team' ? teamOf(it) : kind === 'loc' ? it.loc : it.cat;
       if (v) count[v] = (count[v] || 0) + 1;
@@ -541,14 +545,14 @@
   function visibleItems() {
     const f = FILTERS.find((x) => x.key === state.filter) || FILTERS[0];
     const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
-    const list = state.items.filter((it) => {
+    const list = scopedItems().filter((it) => {
       const l = look(it);
       if (!f.test(it, l)) return false;
       if (state.team && teamOf(it) !== state.team) return false;
       if (state.loc && it.loc !== state.loc) return false;
       if (state.cat && it.cat !== state.cat) return false;
       if (!words.length) return true;
-      const hay = [it.id, it.name, it.cat, it.sub, it.loc, teamOf(it), it.serial, l.label, l.tag].join(' ').toLowerCase();
+      const hay = (TITLE_SEARCH ? String(it.name || '') : [it.id, it.name, it.cat, it.sub, it.loc, teamOf(it), it.serial, l.label, l.tag].join(' ')).toLowerCase();
       return words.every((w) => hay.indexOf(w) >= 0);
     });
     if (state.filter === 'stock') list.sort((a, b) => (a.qty || 0) - (b.qty || 0) || byName(a, b));
@@ -560,7 +564,7 @@
 
   function slot(it, flash) {
     const l = look(it);
-    const team = teamOf(it) !== SHARED ? '<span class="inv-team">' + esc(teamOf(it)) + '</span>' : '';
+    const team = TITLE_SEARCH || teamOf(it) !== SHARED ? '<span class="inv-team">' + esc(teamOf(it)) + '</span>' : '';
     return '<li><button type="button" class="inv-slot is-' + l.key + (flash === it.id ? ' is-flash' : '') + '" data-id="' + esc(it.id) + '">' +
       bed(it, false) +
       '<span class="inv-slot-body">' +
@@ -603,17 +607,17 @@
     }
 
     const list = visibleItems();
-    const total = state.items.filter((it) => look(it).key !== 'retired').length;
+    const total = scopedItems().filter((it) => look(it).key !== 'retired').length;
     const filtered = state.filter !== 'all' || state.q || state.team || state.loc || state.cat;
     count.innerHTML = filtered
       ? 'Showing ' + list.length + ' of ' + plural(total, 'item', 'items') + '<button type="button" class="inv-link" data-act="clear">Clear filters</button>'
       : plural(total, 'item', 'items');
     const flash = state.view ? '' : state.flashId;
-    const teamEmpty = TEAM_MODE && state.team === TEAM_NAME && !state.q && state.filter === 'all' && !state.loc && !state.cat;
+    const teamEmpty = (SCOPE_TEAM || (TEAM_MODE && state.team === TEAM_NAME)) && !state.q && state.filter === 'all' && !state.loc && !state.cat;
     el.innerHTML = list.length
       ? '<ul class="inv-grid">' + list.map((it) => slot(it, flash)).join('') + '</ul>'
       : teamEmpty
-      ? '<div class="inv-empty"><h2 class="inv-empty-title">Nothing for ' + esc(TEAM_NAME) + ' yet</h2><p>' +
+      ? '<div class="inv-empty"><h2 class="inv-empty-title">Nothing for ' + esc(SCOPE_TEAM || TEAM_NAME) + ' yet</h2><p>' +
           (teamLinkOk() ? 'Add the first tool or supply your team keeps in the shops.' : 'Nothing is filed under this team yet.') + '</p>' +
           (teamLinkOk() ? '<div class="inv-empty-actions"><button type="button" class="inv-btn is-primary" data-act="add">Add item</button></div>' : '') + '</div>'
       : '<div class="inv-empty"><h2 class="inv-empty-title">Nothing matches</h2><p>Try another search, or clear the filters to see everything.</p>' +

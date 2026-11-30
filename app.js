@@ -387,6 +387,8 @@
         showScheduleRefresh('Could not refresh', true);
         return;
       }
+      const duty = document.getElementById('on-duty');
+      if (duty) duty.textContent = 'Schedule unavailable. Use the schedule link to check coverage.';
       section.hidden = true;
     };
     const timer = setTimeout(fail, 12000);
@@ -395,6 +397,8 @@
       const next = parseSchedulePayload(payload);
       cleanup();
       if (!next.length) {
+        const duty = document.getElementById('on-duty');
+        if (duty) duty.textContent = 'No shifts are available from the schedule. Use the schedule link to check coverage.';
         if (manual && schedShifts.length) {
           showScheduleRefresh('Could not refresh', true);
           return;
@@ -530,12 +534,12 @@
   }
 
   function schedNowMin() {
-    const n = new Date();
-    return n.getHours() * 60 + n.getMinutes();
+    const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+    return Number(parts.find(p => p.type === 'hour').value) * 60 + Number(parts.find(p => p.type === 'minute').value);
   }
 
   function schedTodayId() {
-    return ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'][new Date().getDay()];
+    return new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'long' }).format(new Date()).toLowerCase();
   }
 
   function schedPeopleNames() {
@@ -829,6 +833,13 @@
   }
 
   function schedTick() {
+    const duty = document.getElementById('on-duty');
+    if (duty) {
+      const nowMinute = schedNowMin();
+      const active = schedShifts.filter(s => s.day === schedTodayId() && nowMinute >= s.time.start && nowMinute < s.time.end);
+      const names = Array.from(new Set(active.flatMap(s => s.people)));
+      duty.textContent = names.length ? names.join(' · ') : 'No student employee is scheduled right now.';
+    }
     const board = document.getElementById('sched-board');
     if (!board || !schedShifts.length) return;
     const range = schedRange(schedShifts);

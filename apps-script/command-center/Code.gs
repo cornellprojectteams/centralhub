@@ -50,6 +50,18 @@ const CACHE_KEY = 'stats_' + CACHE_VERSION;
 
 function doGet(e) {
   const p = (e && e.parameter) ? e.parameter : {};
+  // Explicit public roster action; the existing stats response stays aggregate-only.
+  if (p.action === 'teamOverview') {
+    let data;
+    try { data = publicTeamDrivers_(); }
+    catch (err) { data = { ok: false, error: 'Approved drivers are temporarily unavailable.' }; }
+    const body = JSON.stringify(data);
+    if (p.callback && !/^[A-Za-z_$][\w$]*$/.test(p.callback)) {
+      return ContentService.createTextOutput('{"ok":false}').setMimeType(ContentService.MimeType.JSON);
+    }
+    return ContentService.createTextOutput(p.callback ? p.callback + '(' + body + ');' : body)
+      .setMimeType(p.callback ? ContentService.MimeType.JAVASCRIPT : ContentService.MimeType.JSON);
+  }
   const json = getStatsJson_(p.fresh === '1');
   if (p.callback) {
     // JSONP: the page loads this via <script>, sidestepping CORS.
@@ -58,6 +70,41 @@ function doGet(e) {
       .setMimeType(ContentService.MimeType.JAVASCRIPT);
   }
   return ContentService.createTextOutput(json).setMimeType(ContentService.MimeType.JSON);
+}
+
+// Public fields only: names and teams of rows initialed in O. Do not reuse the
+// application queue's graduation/training/filed filters: this is the sheet roster.
+// The distribution table sits beside the approval data (normally columns T:U).
+function publicTeamDrivers_() {
+  const sh = SpreadsheetApp.openById(SOURCES.drivers).getSheetByName('Approval');
+  if (!sh) throw new Error('Approval tab missing');
+  const values = sh.getDataRange().getValues();
+  const hr = findHeaderRow_(values, ['netid', 'name', 'team'], 5);
+  if (hr < 0) throw new Error('Approval headers missing');
+  const headers = values[hr].map(normh_);
+  const nameCol = findColContains_(headers, ['name']);
+  const netidCol = findColContains_(headers, ['netid']);
+  const teamCol = findColContains_(headers, ['team']);
+  if (nameCol < 0 || netidCol < 0 || teamCol < 0) throw new Error('Approval headers missing');
+  const text = value => String(value == null ? '' : value).trim();
+  const drivers = [];
+  values.slice(hr + 1).forEach(row => {
+    if (!text(row[netidCol]) || !text(row[nameCol]) || !text(row[teamCol]) || !text(row[14])) return;
+    if (['count', 'netid'].indexOf(text(row[netidCol]).toLowerCase()) >= 0) return;
+    drivers.push({ name: text(row[nameCol]), team: text(row[teamCol]) });
+  });
+  let countCol = -1;
+  for (let c = 15; c < headers.length; c++) {
+    if (headers[c] === 'approved' && headers[c - 1] === 'team') { countCol = c; break; }
+  }
+  const distribution = [];
+  if (countCol >= 0) values.slice(hr + 1).forEach(row => {
+    const team = text(row[countCol - 1]);
+    const value = row[countCol];
+    if (team && text(value) !== '' && Number.isFinite(Number(value))) distribution.push({ team: team, count: Number(value) });
+  });
+  return { ok: true, drivers: drivers, distribution: distribution, distributionAvailable: countCol >= 0 && distribution.length > 0,
+    updatedAt: new Date().toISOString() };
 }
 
 function getStatsJson_(fresh) {

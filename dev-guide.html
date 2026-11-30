@@ -303,6 +303,9 @@
     </section>
 
     <section class="doc-section" id="command-api">
+      <p><strong>Teams overview:</strong> <a href="central.html">central.html</a> uses the existing inventory and Space Status apps. Old <code>team.html?team=…</code> links forward to the selected team’s overview. Inventory title search matches each entered word anywhere in the item title; the public team view filters ownership without granting edit access.</p>
+      <p>The approved driver list requires the updated <code>apps-script/command-center/Code.gs</code> in the existing Command Center Apps Script project. Deploy a new version using its current URL. The overview calls <code>?action=teamOverview</code>; <code>TEAM_OVERVIEW_API</code> in <code>config.js</code> must match that deployment. This action returns only approved names, teams, and distribution counts. It reads nonblank initials in Approval column O, without adding graduation or application-queue filters, and compares counts with the adjacent Team/Approved distribution table. A mismatch is flagged for staff to review; it never modifies the sheet. The saved workbook’s chart filters specifically for <code>nhh</code>, so other approvers’ initials can cause a discrepancy.</p>
+      <p>Coverage uses the same <code>SCHEDULE_SHEET</code> as the staff homepage, in America/New_York time. Update that shared configuration when the schedule tab changes. Staff charts, headshots, and AI inventory keywords are deferred.</p>
       <h2><span class="doc-num">10</span>Command Center API</h2>
       <ul>
         <li>Read-only. Reads the sheets in <code>SOURCES</code> and returns one JSON payload.</li>

@@ -83,6 +83,91 @@ const web = (key, params) => {
   const q = new URLSearchParams(params || {});
   return ran(runner.exec(key, 'doGet', [Runner.webEvent(q)]), key + ' doGet ' + q.toString());
 };
+
+check('public team drivers use Approval O and match distribution counts', () => {
+  const data = JSON.parse(web('command', { action: 'teamOverview' }).getContent());
+  must(data.ok && data.drivers.length > 0, 'approved roster is missing');
+  must(data.distributionAvailable, 'distribution table was not found');
+  const counts = {};
+  data.drivers.forEach(d => {
+    must(Object.keys(d).sort().join(',') === 'name,team', 'private driver fields were returned');
+    counts[d.team] = (counts[d.team] || 0) + 1;
+  });
+  data.distribution.forEach(d => must(counts[d.team] === d.count, 'distribution mismatch for ' + d.team));
+  const sheet = account.ss(ids.drivers).getSheetByName('Approval');
+  const before = data.drivers.length;
+  const old = sheet.getRange(3, 15).getValue();
+  sheet.getRange(3, 15).setValue('');
+  const without = JSON.parse(web('command', { action: 'teamOverview' }).getContent());
+  must(without.drivers.length === before - 1, 'blank O should remove the approved row');
+  sheet.getRange(3, 15).setValue('abc');
+  const otherInitials = JSON.parse(web('command', { action: 'teamOverview' }).getContent());
+  must(otherInitials.drivers.length === before, 'approval should accept another approver’s initials');
+  sheet.getRange(3, 15).setValue(old);
+  const jsonp = web('command', { action: 'teamOverview', callback: '__driverTest' }).getContent();
+  must(jsonp.startsWith('__driverTest('), 'JSONP did not use the callback');
+  const bad = web('command', { action: 'teamOverview', callback: 'alert(1)//' }).getContent();
+  must(bad === '{"ok":false}', 'unsafe callback was accepted');
+  return before + ' approved, names/teams only, alternate initials accepted';
+});
+
+check('on-duty names follow Eastern shifts and shift boundaries', () => {
+  const vm = require('vm');
+  const source = fs.readFileSync(path.join(REPO, 'app.js'), 'utf8');
+  const clock = source.slice(source.indexOf('  function schedNowMin()'), source.indexOf('  function schedPeopleNames()'));
+  const tick = source.slice(source.indexOf('  function schedTick()'), source.indexOf('  // Module links'));
+  const duty = { textContent: '' };
+  let instant = '2026-11-30T21:00:00Z'; // Monday, 4pm Eastern
+  class FakeDate extends Date { constructor(...args) { super(...(args.length ? args : [instant])); } }
+  const ctx = { Date: FakeDate, Intl, document: { getElementById: id => id === 'on-duty' ? duty : null },
+    schedShifts: [{ day: 'monday', time: { start: 960, end: 1080 }, people: ['Alex', 'Sam'] }] };
+  vm.createContext(ctx);
+  vm.runInContext(clock + tick, ctx);
+  ctx.schedTick();
+  must(duty.textContent === 'Alex · Sam', 'shift start should include all scheduled names');
+  instant = '2026-11-30T23:00:00Z';
+  ctx.schedTick();
+  must(duty.textContent.includes('No student employee'), 'shift end should exclude the ending shift');
+  instant = '2026-07-06T20:00:00Z';
+  ctx.schedTick();
+  must(duty.textContent === 'Alex · Sam', 'daylight saving time should still resolve to 4pm');
+  instant = '2026-12-01T02:00:00Z';
+  must(ctx.schedTodayId() === 'monday', 'Cornell weekday should not follow UTC midnight');
+  return 'Eastern time, daylight saving, start/end boundaries, multiple employees';
+});
+
+check('inventory title search and team scope stay independent of edit permissions', () => {
+  const vm = require('vm');
+  const source = fs.readFileSync(path.join(REPO, 'inventory.js'), 'utf8');
+  // Execute the actual filtering functions with multiple teams and title fragments.
+  const scope = source.match(/  function scopedItems\(\)[^\n]+/)[0];
+  const visible = source.slice(source.indexOf('  function visibleItems()'), source.indexOf('  function slot('));
+  const items = [
+    { id: 'A', name: 'Corkscrew driver', team: 'Baja' },
+    { id: 'B', name: 'Corkscrew driver', team: 'Rocketry' },
+    { id: 'C', name: 'Socket wrench', team: 'Baja' }
+  ];
+  const ctx = { SCOPE_TEAM: '', TITLE_SEARCH: true, state: { items, filter: 'all', q: 'DRIVER', team: '', loc: '', cat: '' },
+    FILTERS: [{ key: 'all', test: () => true }], look: () => ({}), teamOf: it => it.team, byName: (a,b) => a.name.localeCompare(b.name) };
+  vm.createContext(ctx);
+  vm.runInContext(scope + '\n' + visible, ctx);
+  must(ctx.visibleItems().length === 2, 'central search must include all teams');
+  ctx.state.q = 'corkscrew';
+  must(ctx.visibleItems().length === 2, 'first part of title did not match');
+  ctx.state.q = 'cork driver';
+  must(ctx.visibleItems().length === 2, 'multiple partial title words did not match');
+  ctx.SCOPE_TEAM = 'Baja';
+  must(ctx.visibleItems().length === 1, 'team search leaked another team');
+  ctx.state.q = '';
+  must(ctx.visibleItems().length === 2, 'clearing search must preserve team scope');
+  ctx.state.q = 'Rocketry';
+  must(ctx.visibleItems().length === 0, 'title-only search should not match team names');
+  const teamContext = {};
+  vm.runInNewContext(fs.readFileSync(path.join(REPO, 'teams.js'), 'utf8'), teamContext);
+  must(teamContext.HubTeams.canonical(' CMR ') === 'Mars Rover', 'driver team abbreviation did not resolve');
+  must(teamContext.HubTeams.canonical('CUAIR') === 'Unmanned Air System', 'CUAIR did not resolve');
+  return 'partial words, all teams, fixed team scope, driver abbreviations';
+});
 const team = () => account.ss(ids.space).getSheetByName('Team Contacts').rows()[2];
 
 check('Space Status pages render', () => {
@@ -282,7 +367,7 @@ function freePort() {
   });
   const results = [];
   if (up) {
-    const pages = [['/sandbox/', 200], ['/index.html', 200], ['/admin.html', 200], ['/developer.html', 200], ['/inventory.html', 200], ['/command-center.html', 200],
+    const pages = [['/sandbox/', 200], ['/index.html', 200], ['/central.html', 200], ['/central.html?team=Baja', 200], ['/team.html?team=CEV', 200], ['/central.js', 200], ['/teams.js', 200], ['/central.css', 200], ['/admin.html', 200], ['/developer.html', 200], ['/inventory.html', 200], ['/command-center.html', 200],
       ['/sandbox/sheets/', 200], ['/sandbox/sheets/' + ids.space + '/edit', 200], ['/sandbox/outbox', 200], ['/sandbox/code', 200], ['/sandbox/code/space', 200],
       ['/sandbox/fabman', 200], ['/sandbox/forms/space-status', 200], ['/sandbox/readme', 200], ['/sandbox/space/exec?view=all&admin=1', 200],
       ['/sandbox/inventory/exec?action=list', 200], ['/sandbox/command/exec', 200], ['/apps-script/05_fabman_members.gs', 404], ['/downloads/', 404], ['/sandbox/.state/state.json', 404]];

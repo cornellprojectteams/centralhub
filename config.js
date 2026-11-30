@@ -2,6 +2,9 @@
 // If the deployment URL ever changes, change it here only (used by app.js and team.html).
 window.SPACE_STATUS_URL = 'https://script.google.com/macros/s/AKfycbwNbGjVcBrcsMZiOl2nXzpqZHz04nvKLm9D_aC0VJDz7Xxxf_4kLKlNSOHubPXj1X74/exec';
 
+// Read-only team overview action on the existing Command Center deployment.
+window.TEAM_OVERVIEW_API = 'https://script.google.com/macros/s/AKfycbzSfUQgCfkOpXAmEExVh1bHIbIQ7LAipTzP_uW2x2XKKTmZuGvmxpPI6gS1cw7oLVOz/exec';
+
 // Student Employee Log → Contact Info tab. The staff page reads name, NetID,
 // email, “Can be a Resource for…”, and Roles (no phone / CU ID) via the Sheets
 // JSONP visualization API.

@@ -339,14 +339,17 @@ function drivers(account, ids, r) {
   const pool = people(r, 26);
   const ss = account.addSpreadsheet({ id: ids.drivers, name: 'Project Teams Student Drivers', editors: [] });
   // Approval: row 1 is instructions, row 2 the headers (column P "requested" = filed).
-  const AH = ['Name', 'NetID', 'Grad Year', 'Team', 'Justification', 'Driver safety (RMI2100)', 'Fleet application', 'Sign release', 'Trailer safety', 'Trailer test', 'Email', 'Phone', 'Approved by', 'Date approved', 'Notes', 'requested'];
+  const AH = ['Email', '#', 'Name', 'NetID', 'Grad Year', 'Team', 'Justification', 'Driver safety (RMI2100)', 'Fleet application', 'Sign release', 'Trailer safety', 'Trailer test', 'Psngr van safety (RMI2105)', 'Psngr Van test', 'RMI Approval', 'requested', "Staff notes", 'Trailer test', 'Psngr Van test', 'Team', 'Approved'];
   const approval = pool.map((p, i) => {
     const grad = [year - 1, year, year, year + 1, year + 2, year + 1, year + 3, year + 2][i % 8];
     const kind = i % 6;   // 0-1 filed, 2 ready, 3 blocked, 4 missing info, 5 filed
     const ini = (p.first[0] + p.last[0]).toUpperCase();
-    return [p.name, p.netid, kind === 4 && i % 2 ? '' : grad, kind === 4 && !(i % 2) ? '' : TEAMS[(i * 3) % 24], 'Trailer runs to competition and material pickups',
-      kind === 3 ? '' : ini, ini, kind === 3 && i % 2 ? '' : ini, i % 3 ? ini : '', i % 3 ? ini : '', p.email, '', kind === 2 || kind === 3 || kind === 4 ? '' : 'Ops', '', '', kind === 2 || kind === 3 || kind === 4 ? '' : 'yes'];
+    return [p.email, i + 1, p.name, p.netid, kind === 4 && i % 2 ? '' : grad, kind === 4 && !(i % 2) ? '' : TEAMS[(i * 3) % 24], 'Trailer runs to competition and material pickups',
+      kind === 3 ? '' : ini, ini, kind === 3 && i % 2 ? '' : ini, i % 3 ? ini : '', i % 3 ? ini : '', '', '', kind === 2 || kind === 3 || kind === 4 ? '' : 'nhh', kind === 2 || kind === 3 || kind === 4 ? '' : 'yes'];
   });
+  const approvedCounts = {};
+  approval.forEach(row => { if (row[14] && row[5]) approvedCounts[row[5]] = (approvedCounts[row[5]] || 0) + 1; });
+  Object.keys(approvedCounts).sort().forEach((team, i) => { approval[i][19] = team; approval[i][20] = approvedCounts[team]; });
   tab(ss, 'Approval', [['>> Complete all fields (application not processed with missing info)   >> Initial each upon completion (not processed without safety, fleet, and release)'], AH].concat(approval), { header: false });
   ss.getSheetByName('Approval').getRange(2, 1, 1, AH.length).setFontWeight('bold');
   // Log: row 1 is a banner, the headers are on row 3.

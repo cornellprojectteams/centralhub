@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teams overview | Project Teams Ops Hub</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="central.css">
+  <script src="config.js"></script>
+  <script src="teams.js"></script>
+  <script src="central.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="staff-ui">
+<div class="app-shell">
+  <header class="app-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/cornell-seal.svg" alt="Cornell University" class="logo-seal">
+        <div class="logo-text-block"><div class="logo-text">Project Teams Ops Hub</div><div class="logo-sub">Safety &amp; Operations</div></div>
+      </a>
+      <nav class="overview-nav" aria-label="Hub"><a class="overview-home" href="index.html">Staff homepage</a><a href="central.html">All teams</a></nav>
+    </div>
+  </header>
+  <main class="overview-main">
+    <div class="overview-heading">
+      <div><div class="overview-eyebrow">Student Project Teams</div><h1 id="overview-title">Teams overview</h1><p id="overview-description">Shared resources across the program. Choose a team for its issues, inventory, and approved drivers.</p></div>
+      <div class="overview-picker"><label for="overview-team">View a team</label><select id="overview-team"><option value="">All teams</option></select></div>
+    </div>
+    <nav class="overview-jumps" aria-label="Page sections">
+      <a href="#central-duty" data-central>Who’s on duty</a>
+      <a href="#team-issues" data-team hidden>Open issues</a>
+      <a href="#central-inventory">Inventory</a>
+      <a href="#team-drivers" data-team hidden>Approved drivers</a>
+      <a href="#central-proposals" data-central>Proposals</a>
+      <button class="overview-button" id="overview-share" type="button">Copy page link</button>
+    </nav>
+    <section class="overview-card" id="central-duty" data-central>
+      <div class="overview-card-head"><div><h2>Who’s on duty</h2><p>Scheduled coverage · Eastern time</p></div><a id="duty-source" href="#" target="_blank" rel="noopener">Open schedule</a></div>
+      <div class="overview-content"><p class="duty-name" id="on-duty" role="status">Loading scheduled coverage…</p><p class="overview-note">Names reflect the posted shifts.</p></div>
+      <section class="category sched-section" id="schedule" data-keywords="schedule calendar shift hours who is working desk coverage fa25 monday tuesday wednesday thursday friday saturday sunday shop day week view refresh">
+        <div class="sched-head">
+          <div class="sched-head-text">
+            <h3 class="sched-label">Who&rsquo;s on</h3>
+            <p class="sched-lede" id="sched-lede">Today&rsquo;s desk coverage. Switch to Week to see the rest of the schedule.</p>
+          </div>
+          <div class="sched-tools">
+            <div class="sched-views" id="sched-views" role="group" aria-label="Calendar view">
+              <button type="button" class="sched-view is-active" data-view="day" aria-pressed="true">Day</button>
+              <button type="button" class="sched-view" data-view="week" aria-pressed="false">Week</button>
+            </div>
+            <span class="sched-refreshed" id="sched-refreshed"></span>
+            <button type="button" class="sched-refresh" id="sched-refresh" title="Load the latest from the schedule">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"></path><path d="M21 3v6h-6"></path></svg>
+              <span>Refresh</span>
+            </button>
+            <a class="sched-source" href="https://docs.google.com/spreadsheets/d/1Kfffs0B0U3NZhS3YwFmRbXH3GP2pUZrCu_fylGm10CM/edit?gid=1799869087#gid=1799869087" target="_blank" rel="noopener">FA25 schedule</a>
+          </div>
+        </div>
+        <div class="sched-filters" id="sched-filters" hidden></div>
+        <div class="sched-board is-loading" id="sched-board"></div>
+      </section>
+    </section>
+    <section class="overview-card" id="team-issues" data-team hidden>
+      <div class="overview-card-head"><div><h2>Open issues</h2><p>Your team’s Space Status reports and follow-up work.</p></div><a id="issues-full" target="_blank" rel="noopener">Open issues in a new tab</a></div>
+      <div id="issues-embed"></div>
+    </section>
+    <section class="overview-card" id="central-inventory">
+      <div class="overview-card-head"><div><h2 id="inventory-heading">All teams’ inventory</h2><p id="inventory-description">Search any part of an item’s title across all teams. Each item shows its owning team.</p></div><a id="inventory-full" href="inventory.html?titleOnly=1" target="_blank" rel="noopener">Open inventory in a new tab</a></div>
+      <div id="inventory-embed"></div>
+    </section>
+    <section class="overview-card" id="team-drivers" data-team hidden>
+      <div class="overview-card-head"><div><h2>Approved drivers <span id="driver-count"></span></h2><p>Approved student drivers for this team.</p></div><button class="overview-button" id="drivers-refresh" type="button">Refresh drivers</button></div>
+      <div class="overview-content"><p id="drivers-status" role="status">Loading approved drivers…</p><ul class="driver-list" id="driver-list"></ul><p id="drivers-check" class="overview-note" role="status"></p></div>
+    </section>
+    <section class="overview-card" id="central-proposals" data-central>
+      <div class="overview-card-head"><div><h2>Project proposals</h2><p>Suggest an improvement, browse ideas, and vote. Also available on the staff homepage.</p></div><a id="proposals-full" target="_blank" rel="noopener">Open proposals in a new tab</a></div>
+      <div id="proposals-embed"></div>
+    </section>
+    <noscript><p>Enable JavaScript to choose a team and load spreadsheet data. <a href="inventory.html">Open the inventory</a> or <a href="index.html">return to the staff homepage</a>.</p></noscript>
+  </main>
+  <footer class="app-footer"><div class="footer-bottom"><span>&copy; 2026 Cornell University · Student Project Team Program</span><a href="index.html" style="color:inherit">Staff homepage</a></div></footer>
+</div>
+</body>
+</html>
