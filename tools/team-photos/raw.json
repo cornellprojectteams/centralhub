@@ -404,25 +404,11 @@
       "Biomedical Engineering",
       "2027"
      ],
-     "after": [],
-     "head": "Sarah Nagel"
-    },
-    {
-     "src": "https://cusail.com/images/headshots/no_headshot.jpg",
-     "alt": "No Headshot",
-     "w": 285,
-     "h": 285,
-     "lines": [
-      "Nina Drummond",
-      "Mechanical Team",
-      "Biological Engineering",
-      "2028"
-     ],
      "after": [
       "The",
       "Navigation Subteam"
      ],
-     "head": "Audrey Bucak"
+     "head": "Sarah Nagel"
     },
     {
      "src": "https://cusail.com/images/headshots/nicole.JPG",
@@ -430,13 +416,14 @@
      "w": 285,
      "h": 285,
      "lines": [
+      "Nicole is from Ellicott City, Maryland. Outside of CUSail, you can find her doing the NYT sudoku or eating fruit.",
       "Nicole Luo",
       "Full Team Lead",
       "Computer Science",
       "2027"
      ],
      "after": [],
-     "head": "Nina Drummond"
+     "head": "Audrey Bucak"
     },
     {
      "src": "https://cusail.com/images/headshots/eric.jpg",
@@ -648,11 +635,25 @@
       "Mechanical Engineering",
       "2029"
      ],
+     "after": [],
+     "head": "Colin Park"
+    },
+    {
+     "src": "https://cusail.com/images/headshots/no_headshot.jpg",
+     "alt": "No Headshot",
+     "w": 285,
+     "h": 285,
+     "lines": [
+      "Nina Drummond",
+      "Navigation Team",
+      "Biological Engineering",
+      "2028"
+     ],
      "after": [
       "The",
       "Business & Operations Subteam"
      ],
-     "head": "Colin Park"
+     "head": "Mira Bieber"
     },
     {
      "src": "https://cusail.com/images/headshots/mini.jpg",
@@ -666,7 +667,7 @@
       "2028"
      ],
      "after": [],
-     "head": "Mira Bieber"
+     "head": "Nina Drummond"
     },
     {
      "src": "https://cusail.com/images/headshots/justin.JPG",
@@ -759,14 +760,12 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_John.jpg",
      "alt": "John Apessos",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "John Apessos",
       "Full Team Lead",
-      "2027",
-      "·",
-      "Mechanical Engineering"
+      "2027"
      ],
      "after": [],
      "head": "Team Leads"
@@ -774,14 +773,12 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Lulu.jpg",
      "alt": "Lujine Abdelfattah",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Lujine Abdelfattah",
       "Full Team Lead",
-      "2027",
-      "·",
-      "Computer Science"
+      "2027"
      ],
      "after": [],
      "head": "John Apessos"
@@ -789,14 +786,12 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Nandiniy.jpg",
      "alt": "Nandiniy Velayudhan-Dhamrait",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Nandiniy Velayudhan-Dhamrait",
       "Business Lead",
-      "2028",
-      "·",
-      "Biological Sciences"
+      "2028"
      ],
      "after": [],
      "head": "Lujine Abdelfattah"
@@ -804,14 +799,12 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Sahasra.jpg",
      "alt": "Sahasra Kalwala",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Sahasra Kalwala",
       "Business Lead",
-      "2029",
-      "·",
-      "Economics & Information Science"
+      "2029"
      ],
      "after": [],
      "head": "Nandiniy Velayudhan-Dhamrait"
@@ -819,14 +812,12 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_JasonP.jpg",
      "alt": "Jason Peskin",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Jason Peskin",
       "Electrical Lead",
-      "2027",
-      "·",
-      "Electrical and Computer Engineering"
+      "2027"
      ],
      "after": [],
      "head": "Sahasra Kalwala"
@@ -834,14 +825,12 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Abigail.jpg",
      "alt": "Abigail Gabalski",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Abigail Gabalski",
       "Electrical Lead",
-      "2028",
-      "·",
-      "Electrical and Computer Engineering"
+      "2028"
      ],
      "after": [],
      "head": "Jason Peskin"
@@ -849,14 +838,12 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Angus.jpg",
      "alt": "Angus Chang",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Angus Chang",
       "Mechanical Lead",
-      "2027",
-      "·",
-      "Mechanical Engineering"
+      "2027"
      ],
      "after": [],
      "head": "Abigail Gabalski"
@@ -864,14 +851,12 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Alex.jpg",
      "alt": "Alexander Barry",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Alexander Barry",
       "Mechanical Lead",
-      "2027",
-      "·",
-      "Mechanical Engineering"
+      "2027"
      ],
      "after": [],
      "head": "Angus Chang"
@@ -879,14 +864,12 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Etienne.jpg",
      "alt": "Etienne Sasenarine",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Etienne Sasenarine",
       "Computer Science Lead",
-      "2028",
-      "·",
-      "Computer Science"
+      "2028"
      ],
      "after": [],
      "head": "Alexander Barry"
@@ -894,14 +877,12 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Narayan.jpg",
      "alt": "Narayan Topalli",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Narayan Topalli",
       "Computer Science Lead",
-      "2028",
-      "·",
-      "Computer Science"
+      "2028"
      ],
      "after": [
       "Mechanical"
@@ -911,13 +892,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Alan.jpg",
      "alt": "Alan Munschy",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Alan Munschy",
-      "2027",
-      "·",
-      "Mechanical Engineering"
+      "2027"
      ],
      "after": [],
      "head": "Mechanical"
@@ -925,13 +904,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Alexis.JPG",
      "alt": "Alexis Favre",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Alexis Favre",
-      "2028",
-      "·",
-      "Mechanical Engineering"
+      "2028"
      ],
      "after": [],
      "head": "Alan Munschy"
@@ -939,13 +916,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Frances.jpg",
      "alt": "Frances Hodson",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Frances Hodson",
-      "2029",
-      "·",
-      "Mechanical Engineering"
+      "2029"
      ],
      "after": [],
      "head": "Alexis Favre"
@@ -953,13 +928,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Jessica.jpg",
      "alt": "Jessica An",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Jessica An",
-      "2028",
-      "·",
-      "ORIE"
+      "2028"
      ],
      "after": [],
      "head": "Frances Hodson"
@@ -967,13 +940,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Katelyn.jpg",
      "alt": "Katelyn Zhou",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Katelyn Zhou",
-      "2029",
-      "·",
-      "Mechanical Engineering"
+      "2029"
      ],
      "after": [],
      "head": "Jessica An"
@@ -981,13 +952,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Marco.jpg",
      "alt": "Marco Xerri",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Marco Xerri",
-      "2026",
-      "·",
-      "Mechanical Engineering"
+      "2026"
      ],
      "after": [],
      "head": "Katelyn Zhou"
@@ -995,13 +964,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_MarcosMartinez.jpeg",
      "alt": "Marcos Martinez",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Marcos Martinez",
-      "2028",
-      "·",
-      "Mechanical Engineering"
+      "2028"
      ],
      "after": [],
      "head": "Marco Xerri"
@@ -1009,13 +976,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Nathan.jpeg",
      "alt": "Nathan Sheng",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Nathan Sheng",
-      "2027",
-      "·",
-      "Mechanical Engineering"
+      "2027"
      ],
      "after": [],
      "head": "Marcos Martinez"
@@ -1023,13 +988,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Thomas.jpg",
      "alt": "Thomas Meyer",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Thomas Meyer",
-      "2027",
-      "·",
-      "Mechanical Engineering"
+      "2027"
      ],
      "after": [
       "Electrical"
@@ -1039,13 +1002,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Andrew.jpg",
      "alt": "Andrew Jiang",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Andrew Jiang",
-      "2028",
-      "·",
-      "Computer Science"
+      "2028"
      ],
      "after": [],
      "head": "Electrical"
@@ -1053,13 +1014,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Ashlyn.jpg",
      "alt": "Ashlyn Kang",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Ashlyn Kang",
-      "2029",
-      "·",
-      "Electrical and Computer Engineering"
+      "2029"
      ],
      "after": [],
      "head": "Andrew Jiang"
@@ -1067,13 +1026,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Benny.jpg",
      "alt": "Benny Zhu",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Benny Zhu",
-      "2028",
-      "·",
-      "Electrical and Computer Engineering"
+      "2028"
      ],
      "after": [],
      "head": "Ashlyn Kang"
@@ -1081,13 +1038,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Catherine.jpg",
      "alt": "Catherine Cheng",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Catherine Cheng",
-      "2028",
-      "·",
-      "Electrical and Computer Engineering"
+      "2028"
      ],
      "after": [],
      "head": "Benny Zhu"
@@ -1095,13 +1050,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Gene.jpg",
      "alt": "Geneustace Wickasono",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Geneustace Wickasono",
-      "2027",
-      "·",
-      "Electrical and Computer Engineering"
+      "2027"
      ],
      "after": [],
      "head": "Catherine Cheng"
@@ -1109,13 +1062,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Pragya.jpg",
      "alt": "Pragya Agarwal",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Pragya Agarwal",
-      "2029",
-      "·",
-      "Electrical and Computer Engineering"
+      "2029"
      ],
      "after": [],
      "head": "Geneustace Wickasono"
@@ -1123,13 +1074,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Rumman.jpg",
      "alt": "Rumman Jan",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Rumman Jan",
-      "2028",
-      "·",
-      "Electrical and Computer Engineering"
+      "2028"
      ],
      "after": [],
      "head": "Pragya Agarwal"
@@ -1137,13 +1086,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Toby.jpg",
      "alt": "Toby Huynh",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Toby Huynh",
-      "2027",
-      "·",
-      "Mechanical Engineering"
+      "2027"
      ],
      "after": [],
      "head": "Rumman Jan"
@@ -1151,13 +1098,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_WeiYi.jpeg",
      "alt": "Weiyi Huang",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Weiyi Huang",
-      "2027",
-      "·",
-      "Electrical and Computer Engineering & Aerospace Engineering"
+      "2027"
      ],
      "after": [
       "Computer Science"
@@ -1167,13 +1112,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Bojro.jpg",
      "alt": "Bojro Das",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Bojro Das",
-      "2029",
-      "·",
-      "Mathematics"
+      "2029"
      ],
      "after": [],
      "head": "Computer Science"
@@ -1181,13 +1124,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Emory.jpg",
      "alt": "Emory Vazquez",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Emory Vazquez",
-      "2029",
-      "·",
-      "Computer Science"
+      "2029"
      ],
      "after": [],
      "head": "Bojro Das"
@@ -1195,13 +1136,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Jiya.jpg",
      "alt": "Jiya Choudhary",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Jiya Choudhary",
-      "2029",
-      "·",
-      "Computer Science"
+      "2029"
      ],
      "after": [],
      "head": "Emory Vazquez"
@@ -1209,13 +1148,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_JasonC.jpg",
      "alt": "Jason Chen",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Jason Chen",
-      "2028",
-      "·",
-      "Computer Science"
+      "2028"
      ],
      "after": [],
      "head": "Jiya Choudhary"
@@ -1223,13 +1160,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Pavithra.jpg",
      "alt": "Pavithra Kamatchi Soundaram",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Pavithra Kamatchi Soundaram",
-      "2027",
-      "·",
-      "Computer Science"
+      "2027"
      ],
      "after": [],
      "head": "Jason Chen"
@@ -1237,13 +1172,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Rohan.JPG",
      "alt": "Rohan Shankar",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Rohan Shankar",
-      "2028",
-      "·",
-      "Computer Science"
+      "2028"
      ],
      "after": [],
      "head": "Pavithra Kamatchi Soundaram"
@@ -1251,13 +1184,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Trishia.jpg",
      "alt": "Trishia Khandelwal",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Trishia Khandelwal",
-      "2029",
-      "·",
-      "Computer Science"
+      "2029"
      ],
      "after": [
       "Business"
@@ -1267,13 +1198,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_David.JPG",
      "alt": "David Diao",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "David Diao",
-      "2027",
-      "·",
-      "Public Policy"
+      "2027"
      ],
      "after": [],
      "head": "Business"
@@ -1281,13 +1210,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Helen.jpg",
      "alt": "Helen Zheng",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Helen Zheng",
-      "2029",
-      "·",
-      "ORIE"
+      "2029"
      ],
      "after": [],
      "head": "David Diao"
@@ -1295,13 +1222,11 @@
     {
      "src": "https://cuad.info/images/Members/CUAD_Khushi.jpg",
      "alt": "Khushi Thapar",
-     "w": 250,
-     "h": 300,
+     "w": 210,
+     "h": 263,
      "lines": [
       "Khushi Thapar",
-      "2029",
-      "·",
-      "Economics & Psychology"
+      "2029"
      ],
      "after": [
       "Cornell University Autonomous Drone",
@@ -1999,7 +1924,7 @@
      "head": "Backend Developers"
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/59370444b8a79b445e67187e/38caec37-d4c9-4ac0-8270-89f9d974ca34/IMG_9276.jpeg?format=300w",
+     "src": "https://images.squarespace-cdn.com/content/v1/59370444b8a79b445e67187e/7d8aa15b-13e5-4687-a8cf-a3c34282f745/1782004535544.jpg?format=300w",
      "alt": "",
      "w": 189,
      "h": 189,
@@ -2340,8 +2265,8 @@
     {
      "src": "https://aguaclara.cornell.edu/assets/Team-7122771b.webp",
      "alt": "",
-     "w": 314,
-     "h": 236,
+     "w": 262,
+     "h": 196,
      "lines": [],
      "after": [
       "Team Leads"
@@ -2508,10 +2433,32 @@
      "head": "Chairs"
     },
     {
+     "src": "https://aguaclara.cornell.edu/assets/hondurasteam-09077097.webp",
+     "alt": "",
+     "w": 648,
+     "h": 486,
+     "lines": [
+      "Subteams",
+      "Dissolved Organic Matter",
+      "Ram Pump",
+      "UASB - Wet Lab",
+      "UASB - Biogas",
+      "Automated Coagulant Dosing Control (ACDC)",
+      "Electronics and Data Infrastructure (EDI)",
+      "Floc Modeling",
+      "Plant Operations Smartphone Tracker (POST)",
+      "Going Global"
+     ],
+     "after": [
+      "Dissolved Organic Matter"
+     ],
+     "head": "Chairs"
+    },
+    {
      "src": "https://aguaclara.cornell.edu/img/headshots/mmt227.jpg",
      "alt": "Michelle Tang",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Lead",
       "Michelle Tang",
@@ -2526,8 +2473,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/aa2927.jpg",
      "alt": "Ayaka Ammon",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Ayaka Ammon",
@@ -2543,8 +2490,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/kdk85.jpg",
      "alt": "Katie Kim",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Lead",
       "Katie Kim",
@@ -2559,8 +2506,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/ij53.jpg",
      "alt": "Isaac Jiang",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Isaac Jiang",
@@ -2575,8 +2522,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/bdd46.jpg",
      "alt": "Brae Dunham",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Brae Dunham",
@@ -2597,8 +2544,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/fc379.jpg",
      "alt": "Fiona Chen",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Lead",
       "Fiona Chen",
@@ -2613,8 +2560,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/qew3.jpg",
      "alt": "Quinn Wagner",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Quinn Wagner",
@@ -2629,8 +2576,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/mg2528.jpg",
      "alt": "Mavi Gomceli",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Mavi Gomceli",
@@ -2647,8 +2594,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/aso42.jpg",
      "alt": "Amelia Overton",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Lead",
       "Amelia Overton",
@@ -2663,8 +2610,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/hsm75.jpg",
      "alt": "Helena Martinez",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Helena Martinez",
@@ -2681,8 +2628,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/cc2873.jpg",
      "alt": "Claire Chiu",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Lead",
       "Claire Chiu",
@@ -2697,8 +2644,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/lm974.jpg",
      "alt": "Mike Ma",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Mike Ma",
@@ -2713,8 +2660,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/ct685.jpg",
      "alt": "Chloe Tseng",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Chloe Tseng",
@@ -2729,8 +2676,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/jw2862.jpg",
      "alt": "Eric Wang",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Eric Wang",
@@ -2746,8 +2693,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/asa253.jpg",
      "alt": "Ayesha Abdiel",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Lead",
       "Ayesha Abdiel",
@@ -2762,8 +2709,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/jd2368.jpg",
      "alt": "Jayden Doshi",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Jayden Doshi",
@@ -2778,8 +2725,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/gz282.jpg",
      "alt": "Angela Zhang",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Angela Zhang",
@@ -2795,8 +2742,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/ag2698.jpg",
      "alt": "Aaron Gu",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Lead",
       "Aaron Gu",
@@ -2811,8 +2758,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/as4447.jpg",
      "alt": "Aronya Sarker",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Aronya Sarker",
@@ -2826,8 +2773,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/im398.jpg",
      "alt": "Irene Ma",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Irene Ma",
@@ -2844,8 +2791,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/dr654.jpg",
      "alt": "Daniel Romero",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Lead",
       "Daniel Romero",
@@ -2860,8 +2807,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/ec975.jpg",
      "alt": "Elizabeth Chen",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Elizabeth Chen",
@@ -2875,8 +2822,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/aq63.jpg",
      "alt": "Anthony (Alan) Querbach",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Anthony (Alan) Querbach",
@@ -2892,8 +2839,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/naz33.jpg",
      "alt": "Natna Zena",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Lead",
       "Natna Zena",
@@ -2907,8 +2854,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/arw267.jpg",
      "alt": "Andre Watts",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Andre Watts",
@@ -2929,8 +2876,8 @@
     {
      "src": "https://aguaclara.cornell.edu/img/headshots/sw2365.jpg",
      "alt": "Samuel Wen",
-     "w": 240,
-     "h": 288,
+     "w": 220,
+     "h": 264,
      "lines": [
       "Subteam Member",
       "Samuel Wen",
@@ -2947,8 +2894,8 @@
     {
      "src": "https://aguaclara.cornell.edu/assets/Richardson-d2396ef2.webp",
      "alt": "richardson",
-     "w": 297,
-     "h": 343,
+     "w": 267,
+     "h": 308,
      "lines": [
       "Faculty Advisor"
      ],
@@ -2958,8 +2905,8 @@
     {
      "src": "https://aguaclara.cornell.edu/assets/oliver-8235ea2d.webp",
      "alt": "oliver",
-     "w": 297,
-     "h": 343,
+     "w": 267,
+     "h": 308,
      "lines": [
       "Technical Advisor - POST"
      ],
@@ -2971,8 +2918,8 @@
     {
      "src": "https://aguaclara.cornell.edu/assets/lizeth-389d8e51.webp",
      "alt": "lizeth",
-     "w": 297,
-     "h": 342,
+     "w": 267,
+     "h": 308,
      "lines": [
       "Technical Advisor - DOM"
      ],
@@ -2982,8 +2929,8 @@
     {
      "src": "https://aguaclara.cornell.edu/assets/monroe-a940744c.webp",
      "alt": "monroe",
-     "w": 297,
-     "h": 270,
+     "w": 267,
+     "h": 243,
      "lines": [
       "Our founder"
      ],
@@ -3507,7 +3454,7 @@
      "head": "Vienna Li"
     },
     {
-     "src": "https://www.cornellautoboat.com/_next/image?url=https%3A%2F%2Fuk7thkqkj3aqofka.public.blob.vercel-storage.com%2Fteam%2FteamPhotos%2FFull_Team_2.webp&w=1920&q=75",
+     "src": "https://www.cornellautoboat.com/_next/image?url=https%3A%2F%2Fuk7thkqkj3aqofka.public.blob.vercel-storage.com%2Fteam%2FteamPhotos%2Fkyler_lin.webp&w=1920&q=75",
      "alt": "Kyler Lin, Robotics",
      "w": 250,
      "h": 235,
@@ -4979,18 +4926,6 @@
      "head": "Cole Finnan"
     },
     {
-     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Alex_Rokkos.webp",
-     "alt": "Alex Rokkos",
-     "w": 250,
-     "h": 250,
-     "lines": [
-      "Alex Rokkos",
-      "Mechanical Engineering '28"
-     ],
-     "after": [],
-     "head": "Arda Griffin"
-    },
-    {
      "src": "https://baja.mae.cornell.edu/assets/img/headshots/Rocco_Vitela.webp",
      "alt": "Rocco Vitela",
      "w": 250,
@@ -5000,7 +4935,7 @@
       "Mechanical Engineering '28"
      ],
      "after": [],
-     "head": "Alex Rokkos"
+     "head": "Arda Griffin"
     },
     {
      "src": "https://baja.mae.cornell.edu/assets/img/headshots/Alexandra_Elia.webp",
@@ -5047,22 +4982,10 @@
       "Eva Odio",
       "Mechanical Engineering '29"
      ],
-     "after": [],
-     "head": "Donovan Ennis"
-    },
-    {
-     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Alexander_Taylor.webp",
-     "alt": "Alex Taylor",
-     "w": 250,
-     "h": 250,
-     "lines": [
-      "Alex Taylor",
-      "MAE + ECE '29"
-     ],
      "after": [
       "Transmission Subteam"
      ],
-     "head": "Eva Odio"
+     "head": "Donovan Ennis"
     },
     {
      "src": "https://baja.mae.cornell.edu/assets/img/headshots/Trevor_Boshnack.webp",
@@ -5090,7 +5013,7 @@
      "head": "Trevor Boshnack"
     },
     {
-     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Theresa_Pritchett.webp",
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Tyler_JohnsonPritchett.webp",
      "alt": "Tyler Johnson-Pritchett",
      "w": 250,
      "h": 250,
@@ -5098,10 +5021,22 @@
       "Tyler Johnson-Pritchett",
       "Mechanical Engineering '29"
      ],
+     "after": [],
+     "head": "Ashlyn Roeder"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Nick_Klein.webp",
+     "alt": "Nick Klein",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Nick Klein",
+      "ECE '29"
+     ],
      "after": [
       "Suspension Subteam"
      ],
-     "head": "Ashlyn Roeder"
+     "head": "Tyler Johnson-Pritchett"
     },
     {
      "src": "https://baja.mae.cornell.edu/assets/img/headshots/Sava_Iliev.webp",
@@ -5236,10 +5171,22 @@
       "Quinn Teather",
       "Engineering Physics '29"
      ],
+     "after": [],
+     "head": "Calliope McFadden"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Leila_Kipnes.webp",
+     "alt": "Leila Kipnes",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Leila Kipnes",
+      "Mechanical Engineering '29"
+     ],
      "after": [
       "Brakes Subteam"
      ],
-     "head": "Calliope McFadden"
+     "head": "Quinn Teather"
     },
     {
      "src": "https://baja.mae.cornell.edu/assets/img/headshots/Magnus_Carson.webp",
@@ -5350,10 +5297,34 @@
       "Le Wang",
       "Economics + English '29"
      ],
+     "after": [],
+     "head": "Paige Elliott"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Matt_Chen.webp",
+     "alt": "Matt Chen",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Matt Chen",
+      "Economics + Government '29"
+     ],
+     "after": [],
+     "head": "Le Wang"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Jake_Quintana.webp",
+     "alt": "Jake Quintana",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Jake Quintana",
+      "Applied Economics and Management '29"
+     ],
      "after": [
       "R&D"
      ],
-     "head": "Paige Elliott"
+     "head": "Matt Chen"
     },
     {
      "src": "https://baja.mae.cornell.edu/assets/img/headshots/Maya_Chakraborty.webp",
@@ -5425,14 +5396,232 @@
       "Mechanical Engineering '27"
      ],
      "after": [
-      "New Members",
-      "Apply Now",
+      "New Members"
+     ],
+     "head": "Hugo Mazzali"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Aaron_Alexander.webp",
+     "alt": "Aaron Alexander",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Aaron Alexander",
+      "ECE '30"
+     ],
+     "after": [],
+     "head": "New Members"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Zane_Bacon.webp",
+     "alt": "Zane Bacon",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Zane Bacon",
+      "MAE + ORIE '30"
+     ],
+     "after": [],
+     "head": "Aaron Alexander"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Lizzie_Cameron.webp",
+     "alt": "Lizzie Cameron",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Lizzie Cameron",
+      "HADM '30"
+     ],
+     "after": [],
+     "head": "Zane Bacon"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Marshall_Ginsberg.webp",
+     "alt": "Marshall Ginsberg",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Marshall Ginsberg",
+      "Economics '30"
+     ],
+     "after": [],
+     "head": "Lizzie Cameron"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/TJ_Guido.webp",
+     "alt": "TJ Guido",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "TJ Guido",
+      "Mechanical Engineering '29"
+     ],
+     "after": [],
+     "head": "Marshall Ginsberg"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Rowan_Hamilton.webp",
+     "alt": "Rowan Hamilton",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Rowan Hamilton",
+      "Mechanical Engineering '30"
+     ],
+     "after": [],
+     "head": "TJ Guido"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Agata_Iachello.webp",
+     "alt": "Agata Iachello",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Agata Iachello",
+      "Mechanical Engineering '30"
+     ],
+     "after": [],
+     "head": "Rowan Hamilton"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Amir_Ibrahim.webp",
+     "alt": "Amir Ibrahim",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Amir Ibrahim",
+      "ORIE '30"
+     ],
+     "after": [],
+     "head": "Agata Iachello"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Yuna_Jeong.webp",
+     "alt": "Yuna Jeong",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Yuna Jeong",
+      "Mechanical Engineering '30"
+     ],
+     "after": [],
+     "head": "Amir Ibrahim"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Ian_JoraMacrea.webp",
+     "alt": "Ian Jora Macrea",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Ian Jora Macrea",
+      "ECE '30"
+     ],
+     "after": [],
+     "head": "Yuna Jeong"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Alexa_Kagiwada.webp",
+     "alt": "Alexa Kagiwada",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Alexa Kagiwada",
+      "Mechanical Engineering '30"
+     ],
+     "after": [],
+     "head": "Ian Jora Macrea"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Colby_Lewis.webp",
+     "alt": "Colby Lewis",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Colby Lewis",
+      "Mechanical Engineering '30"
+     ],
+     "after": [],
+     "head": "Alexa Kagiwada"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Sophie_Milner.webp",
+     "alt": "Sophie Milner",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Sophie Milner",
+      "Mechanical Engineering '30"
+     ],
+     "after": [],
+     "head": "Colby Lewis"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Grace_Qiu.webp",
+     "alt": "Grace Qiu",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Grace Qiu",
+      "Mechanical Engineering '30"
+     ],
+     "after": [],
+     "head": "Sophie Milner"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Luke_Rand.webp",
+     "alt": "Luke Rand",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Luke Rand",
+      "CS + E&S '30"
+     ],
+     "after": [],
+     "head": "Grace Qiu"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Diana_Senderzon.webp",
+     "alt": "Diana Senderzon",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Diana Senderzon",
+      "Mechanical Engineering '30"
+     ],
+     "after": [],
+     "head": "Luke Rand"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Tiffany_Sun.webp",
+     "alt": "Tiffany Sun",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Tiffany Sun",
+      "ECE '30"
+     ],
+     "after": [],
+     "head": "Diana Senderzon"
+    },
+    {
+     "src": "https://baja.mae.cornell.edu/assets/img/headshots/Theo_VanderMarck.webp",
+     "alt": "Theo VanderMarck",
+     "w": 250,
+     "h": 250,
+     "lines": [
+      "Theo VanderMarck",
+      "Mechanical Engineering '30"
+     ],
+     "after": [
       "Baja Racing at Cornell",
       "Student Project Team",
       "Contact us using the emails below:",
-      "General Inquiries:"
+      "General Inquiries:",
+      "baja@cornell.edu",
+      "Sponsorships:"
      ],
-     "head": "Hugo Mazzali"
+     "head": "Tiffany Sun"
     }
    ]
   }
@@ -6664,18 +6853,6 @@
      "head": "Mold & Analysis"
     },
     {
-     "src": "https://images.squarespace-cdn.com/content/v1/5d17e5537862e000010516bf/bc3fd28b-b7dd-41ad-8fab-3edca02d9bce/Carmen-Dai.jpg?format=300w",
-     "alt": "",
-     "w": 275,
-     "h": 275,
-     "lines": [],
-     "after": [
-      "Carmen Dai",
-      "Chemical Engineering"
-     ],
-     "head": "Mold & Analysis"
-    },
-    {
      "src": "https://images.squarespace-cdn.com/content/v1/5d17e5537862e000010516bf/79dcf5fd-c705-41fc-ba1e-ab022bd4f11b/IMG_5347.png?format=300w",
      "alt": "",
      "w": 275,
@@ -7809,9 +7986,9 @@
       "Who we are",
       "Fall 2026",
       ".",
-      "72",
+      "84",
       "Members",
-      "14"
+      "16"
      ],
      "head": "Team"
     },
@@ -8059,6 +8236,18 @@
      "head": "Development"
     },
     {
+     "src": "https://new.cornelldti.org/team/teamHeadshots/ak2882.jpg",
+     "alt": "Adi Kejriwal's profile picture",
+     "w": 231,
+     "h": 231,
+     "lines": [
+      "Adi Kejriwal",
+      "Developer"
+     ],
+     "after": [],
+     "head": "Development"
+    },
+    {
      "src": "https://new.cornelldti.org/team/teamHeadshots/as4288.jpg",
      "alt": "Amber Shen's profile picture",
      "w": 231,
@@ -8073,8 +8262,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/bs887.jpg",
      "alt": "Bryan Shao's profile picture",
-     "w": 231,
-     "h": 231,
+     "w": 232,
+     "h": 232,
      "lines": [
       "Bryan Shao",
       "Developer"
@@ -8085,8 +8274,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/cms556.jpg",
      "alt": "Chelsea She's profile picture",
-     "w": 232,
-     "h": 232,
+     "w": 231,
+     "h": 231,
      "lines": [
       "Chelsea She",
       "Developer"
@@ -8119,6 +8308,30 @@
      "head": "Development"
     },
     {
+     "src": "https://new.cornelldti.org/team/teamHeadshots/esm256.jpg",
+     "alt": "Esha Madamalla's profile picture",
+     "w": 232,
+     "h": 232,
+     "lines": [
+      "Esha Madamalla",
+      "Developer"
+     ],
+     "after": [],
+     "head": "Development"
+    },
+    {
+     "src": "https://new.cornelldti.org/team/teamHeadshots/hyy4.jpg",
+     "alt": "Hailey Yoon's profile picture",
+     "w": 231,
+     "h": 231,
+     "lines": [
+      "Hailey Yoon",
+      "Developer"
+     ],
+     "after": [],
+     "head": "Development"
+    },
+    {
      "src": "https://new.cornelldti.org/team/teamHeadshots/jhg294.jpg",
      "alt": "Jason Guo's profile picture",
      "w": 231,
@@ -8133,8 +8346,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/jk2756.jpg",
      "alt": "Jimin Kim's profile picture",
-     "w": 232,
-     "h": 232,
+     "w": 231,
+     "h": 231,
      "lines": [
       "Jimin Kim",
       "Developer"
@@ -8145,8 +8358,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/jt938.jpg",
      "alt": "Jane Tenecota Villa's profile picture",
-     "w": 231,
-     "h": 231,
+     "w": 232,
+     "h": 232,
      "lines": [
       "Jane Tenecota Villa",
       "Developer"
@@ -8181,8 +8394,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/mai62.jpg",
      "alt": "Matthew Izaguirre's profile picture",
-     "w": 232,
-     "h": 232,
+     "w": 231,
+     "h": 231,
      "lines": [
       "Matthew Izaguirre",
       "Developer"
@@ -8193,8 +8406,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/ms3886.jpg",
      "alt": "Max Shi's profile picture",
-     "w": 231,
-     "h": 231,
+     "w": 232,
+     "h": 232,
      "lines": [
       "Max Shi",
       "Developer"
@@ -8229,13 +8442,18 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/pc745.jpg",
      "alt": "Nadia Choophungart's profile picture",
-     "w": 232,
-     "h": 232,
+     "w": 231,
+     "h": 231,
      "lines": [
       "Nadia Choophungart",
       "Developer"
      ],
-     "after": [],
+     "after": [
+      "Timothy So",
+      "Developer",
+      "Raj Iyer",
+      "Developer"
+     ],
      "head": "Development"
     },
     {
@@ -8265,8 +8483,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/yh2356.jpg",
      "alt": "Eddie Hu's profile picture",
-     "w": 231,
-     "h": 231,
+     "w": 232,
+     "h": 232,
      "lines": [
       "Eddie Hu",
       "Developer"
@@ -8277,8 +8495,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/ajq22.jpg",
      "alt": "Andrew Qian's profile picture",
-     "w": 232,
-     "h": 232,
+     "w": 231,
+     "h": 231,
      "lines": [
       "Andrew Qian",
       "Dev Advisor"
@@ -8338,10 +8556,22 @@
      "head": "Design"
     },
     {
-     "src": "https://new.cornelldti.org/team/teamHeadshots/cpr58.jpg",
-     "alt": "Clément Rozé's profile picture",
+     "src": "https://new.cornelldti.org/team/teamHeadshots/aw967.jpg",
+     "alt": "Angie Wang's profile picture",
      "w": 231,
      "h": 231,
+     "lines": [
+      "Angie Wang",
+      "Designer"
+     ],
+     "after": [],
+     "head": "Design"
+    },
+    {
+     "src": "https://new.cornelldti.org/team/teamHeadshots/cpr58.jpg",
+     "alt": "Clément Rozé's profile picture",
+     "w": 232,
+     "h": 232,
      "lines": [
       "Clément Rozé",
       "Designer"
@@ -8352,10 +8582,22 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/ik365.jpg",
      "alt": "Ishika Korla's profile picture",
-     "w": 232,
-     "h": 232,
+     "w": 231,
+     "h": 231,
      "lines": [
       "Ishika Korla",
+      "Designer"
+     ],
+     "after": [],
+     "head": "Design"
+    },
+    {
+     "src": "https://new.cornelldti.org/team/teamHeadshots/jab943.jpg",
+     "alt": "Jack Barillaro's profile picture",
+     "w": 231,
+     "h": 231,
+     "lines": [
+      "Jack Barillaro",
       "Designer"
      ],
      "after": [],
@@ -8368,6 +8610,18 @@
      "h": 231,
      "lines": [
       "Jerry Chen",
+      "Designer"
+     ],
+     "after": [],
+     "head": "Design"
+    },
+    {
+     "src": "https://new.cornelldti.org/team/teamHeadshots/jl4875.jpg",
+     "alt": "Joon Lee's profile picture",
+     "w": 232,
+     "h": 232,
+     "lines": [
+      "Joon Lee",
       "Designer"
      ],
      "after": [],
@@ -8400,8 +8654,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/ocl9.jpg",
      "alt": "Olivia Lee's profile picture",
-     "w": 232,
-     "h": 232,
+     "w": 231,
+     "h": 231,
      "lines": [
       "Olivia Lee",
       "Designer"
@@ -8412,8 +8666,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/wc679.jpg",
      "alt": "Winnie Chan's profile picture",
-     "w": 231,
-     "h": 231,
+     "w": 232,
+     "h": 232,
      "lines": [
       "Winnie Chan",
       "Designer"
@@ -8448,8 +8702,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/el728.jpg",
      "alt": "Erica Lee's profile picture",
-     "w": 232,
-     "h": 232,
+     "w": 231,
+     "h": 231,
      "lines": [
       "Erica Lee",
       "Design Advisor"
@@ -8460,8 +8714,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/rcd239.jpg",
      "alt": "Renee Du's profile picture",
-     "w": 231,
-     "h": 231,
+     "w": 232,
+     "h": 232,
      "lines": [
       "Renee Du",
       "Design Advisor"
@@ -8505,14 +8759,17 @@
       "Angela Koo",
       "Business"
      ],
-     "after": [],
+     "after": [
+      "Alex Chu",
+      "Business"
+     ],
      "head": "Business"
     },
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/cwf57.jpg",
      "alt": "Claire Fang's profile picture",
-     "w": 232,
-     "h": 232,
+     "w": 231,
+     "h": 231,
      "lines": [
       "Claire Fang",
       "Business"
@@ -8547,8 +8804,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/il323.jpg",
      "alt": "Iris Lu's profile picture",
-     "w": 231,
-     "h": 231,
+     "w": 232,
+     "h": 232,
      "lines": [
       "Iris Lu",
       "Business"
@@ -8559,8 +8816,8 @@
     {
      "src": "https://new.cornelldti.org/team/teamHeadshots/its9.jpg",
      "alt": "Isabella Shi's profile picture",
-     "w": 232,
-     "h": 232,
+     "w": 231,
+     "h": 231,
      "lines": [
       "Isabella Shi",
       "Business"
@@ -8593,12 +8850,48 @@
      "head": "Business"
     },
     {
+     "src": "https://new.cornelldti.org/team/teamHeadshots/rkh79.jpg",
+     "alt": "Rachael Hong's profile picture",
+     "w": 232,
+     "h": 232,
+     "lines": [
+      "Rachael Hong",
+      "Business"
+     ],
+     "after": [],
+     "head": "Business"
+    },
+    {
      "src": "https://new.cornelldti.org/team/teamHeadshots/sh2689.jpg",
      "alt": "Saad Hashmi's profile picture",
      "w": 231,
      "h": 231,
      "lines": [
       "Saad Hashmi",
+      "Business"
+     ],
+     "after": [],
+     "head": "Business"
+    },
+    {
+     "src": "https://new.cornelldti.org/team/teamHeadshots/xc627.jpg",
+     "alt": "Elise Cheng's profile picture",
+     "w": 231,
+     "h": 231,
+     "lines": [
+      "Elise Cheng",
+      "Business"
+     ],
+     "after": [],
+     "head": "Business"
+    },
+    {
+     "src": "https://new.cornelldti.org/team/teamHeadshots/yy2464.jpg",
+     "alt": "Yilin Yang's profile picture",
+     "w": 231,
+     "h": 231,
+     "lines": [
+      "Yilin Yang",
       "Business"
      ],
      "after": [],
@@ -9311,7 +9604,7 @@
    "url": "https://www.cornellassist.com/AboutUs",
    "items": [
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fblur-tl.0zkcf-5l81157.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fblur-tl.0zkcf-5l81157.png&w=384&q=75",
      "alt": "",
      "w": 293,
      "h": 242,
@@ -9320,7 +9613,7 @@
      "head": ""
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fblur-tr.0u9ef7h9r6iou.png&w=640&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fblur-tr.0u9ef7h9r6iou.png&w=640&q=75",
      "alt": "",
      "w": 474,
      "h": 508,
@@ -9329,7 +9622,7 @@
      "head": ""
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-pic.01erniyfdvkmn.png&w=1080&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-pic.01erniyfdvkmn.png&w=1080&q=75",
      "alt": "Cornell Assistive Technologies team photo",
      "w": 546,
      "h": 400,
@@ -9345,10 +9638,10 @@
      "head": ""
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnatalie-shepherd.024of4dtnoi61.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnatalie-shepherd.024of4dtnoi61.png&w=384&q=75",
      "alt": "Natalie Shepherd",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Natalie Shepherd",
       "Full Team Lead"
@@ -9357,10 +9650,10 @@
      "head": "Our Team Leads"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsavaas-iqbal.004ml_cehbecg.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsavaas-iqbal.004ml_cehbecg.png&w=384&q=75",
      "alt": "Savaas Iqbal",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Savaas Iqbal",
       "Full Team Lead"
@@ -9369,10 +9662,10 @@
      "head": "Natalie Shepherd"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Falan-wu.0zzy_-cmt-dk5.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Falan-wu.0zzy_-cmt-dk5.png&w=384&q=75",
      "alt": "Alan Wu",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Alan Wu",
       "Engineering Lead"
@@ -9381,10 +9674,10 @@
      "head": "Savaas Iqbal"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fandy-chen.0pkc~ajl87_y_.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fandy-chen.0pkc~ajl87_y_.png&w=384&q=75",
      "alt": "Andy Chen",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Andy Chen",
       "Engineering Lead"
@@ -9393,10 +9686,10 @@
      "head": "Alan Wu"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fria-dhulia.0smr6703l0o6..png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fria-dhulia.0smr6703l0o6..png&w=384&q=75",
      "alt": "Ria Dhulia",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Ria Dhulia",
       "Engineering Lead"
@@ -9405,10 +9698,10 @@
      "head": "Andy Chen"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Frishabh-dholakia.14.7t8ud8yg5j.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Frishabh-dholakia.14.7t8ud8yg5j.png&w=384&q=75",
      "alt": "Rishabh Dholakia",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Rishabh Dholakia",
       "Engineering Lead"
@@ -9417,10 +9710,10 @@
      "head": "Ria Dhulia"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fjosephine-kelly.0lmn3kmrp_iqf.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fjosephine-kelly.0lmn3kmrp_iqf.png&w=384&q=75",
      "alt": "Josephine Kelly",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Josephine Kelly",
       "Education & Advocacy Lead"
@@ -9429,10 +9722,10 @@
      "head": "Rishabh Dholakia"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsophia-roache.0v8m8tvgjhz2-.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsophia-roache.0v8m8tvgjhz2-.png&w=384&q=75",
      "alt": "Sophia Roache",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Sophia Roache",
       "Education & Advocacy Lead"
@@ -9441,10 +9734,10 @@
      "head": "Josephine Kelly"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Frichard-ballard.15wa015ric59u.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Frichard-ballard.15wa015ric59u.png&w=384&q=75",
      "alt": "Richard Ballard",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Richard Ballard",
       "Business Lead"
@@ -9453,10 +9746,10 @@
      "head": "Sophia Roache"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fabigail-jin.0ig1z3f.9.np8.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fabigail-jin.0ig1z3f.9.np8.png&w=384&q=75",
      "alt": "Abigail Jin",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Abigail Jin",
       "Business Lead"
@@ -9467,10 +9760,10 @@
      "head": "Richard Ballard"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fshannon-lin.15sz_ej.j4wu0.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fshannon-lin.15sz_ej.j4wu0.png&w=384&q=75",
      "alt": "Shannon Lin",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Shannon Lin",
       "Engineering"
@@ -9479,10 +9772,10 @@
      "head": "Engineering Subteam"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fannie-park.0ay38sa0pjnjg.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fannie-park.0ay38sa0pjnjg.png&w=384&q=75",
      "alt": "Annie Park",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Annie Park",
       "Engineering"
@@ -9491,10 +9784,10 @@
      "head": "Shannon Lin"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femily-wang.0pr0r3_kh9xjr.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femily-wang.0pr0r3_kh9xjr.png&w=384&q=75",
      "alt": "Emily Wang",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Emily Wang",
       "Engineering"
@@ -9503,10 +9796,10 @@
      "head": "Annie Park"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fliz-pappania.0y3ju70dtyz9a.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fliz-pappania.0y3ju70dtyz9a.png&w=384&q=75",
      "alt": "Liz Pappania",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Liz Pappania",
       "Engineering"
@@ -9515,10 +9808,10 @@
      "head": "Emily Wang"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fajaa-sungma-sigri-naah.0cwnrjx1_ebq4.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fajaa-sungma-sigri-naah.0cwnrjx1_ebq4.png&w=384&q=75",
      "alt": "Ajaa-Sungma Sigri-Naah",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Ajaa-Sungma Sigri-Naah",
       "Engineering"
@@ -9527,10 +9820,10 @@
      "head": "Liz Pappania"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmadhu-balaji.0_n2zc80g5siw.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmadhu-balaji.0_n2zc80g5siw.png&w=384&q=75",
      "alt": "Madhu Balaji",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Madhu Balaji",
       "Engineering"
@@ -9539,10 +9832,10 @@
      "head": "Ajaa-Sungma Sigri-Naah"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flila-alderete.11jtfd0hsk30o.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Flila-alderete.11jtfd0hsk30o.png&w=384&q=75",
      "alt": "Lila Alderete",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Lila Alderete",
       "Engineering"
@@ -9551,10 +9844,10 @@
      "head": "Madhu Balaji"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdiya-sheth.0nxa-df-omkgf.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdiya-sheth.0nxa-df-omkgf.png&w=384&q=75",
      "alt": "Diya Sheth",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Diya Sheth",
       "Engineering"
@@ -9563,10 +9856,10 @@
      "head": "Lila Alderete"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmerve-tutar.170bl2r92w0hr.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmerve-tutar.170bl2r92w0hr.png&w=384&q=75",
      "alt": "Merve Tutar",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Merve Tutar",
       "Engineering"
@@ -9575,10 +9868,10 @@
      "head": "Diya Sheth"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fjay-zhu.0rn0jne7~jg0o.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fjay-zhu.0rn0jne7~jg0o.png&w=384&q=75",
      "alt": "Jay Zhu",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Jay Zhu",
       "Engineering"
@@ -9587,22 +9880,34 @@
      "head": "Merve Tutar"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fjayesha-sharma.02htsk5m18mbr.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
-     "alt": "Jayesha Sharma",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fportrait-placeholder%20copy.0j66t50gjm27l.jpg&w=384&q=75",
+     "alt": "Logan Roberts",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
-      "Jayesha Sharma",
+      "Logan Roberts",
       "Engineering"
      ],
      "after": [],
      "head": "Jay Zhu"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fserena-inderjit.0a6i_f_ylhyx2.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fjayesha-sharma.02htsk5m18mbr.png&w=384&q=75",
+     "alt": "Jayesha Sharma",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Jayesha Sharma",
+      "Engineering"
+     ],
+     "after": [],
+     "head": "Logan Roberts"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fserena-inderjit.0a6i_f_ylhyx2.png&w=384&q=75",
      "alt": "Serena Inderjit",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Serena Inderjit",
       "Engineering"
@@ -9611,10 +9916,10 @@
      "head": "Jayesha Sharma"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsahana-behera.04xx4u9zxvce7.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsahana-behera.04xx4u9zxvce7.png&w=384&q=75",
      "alt": "Sahana Behera",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Sahana Behera",
       "Engineering"
@@ -9623,10 +9928,10 @@
      "head": "Serena Inderjit"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdavid-shepherd.0e37p9h7ezeqj.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdavid-shepherd.0e37p9h7ezeqj.png&w=384&q=75",
      "alt": "David Shepherd",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "David Shepherd",
       "Engineering"
@@ -9635,10 +9940,10 @@
      "head": "Sahana Behera"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsaejoon-park.12ip7rql~cd23.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsaejoon-park.12ip7rql~cd23.png&w=384&q=75",
      "alt": "Saejoon Park",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Saejoon Park",
       "Engineering"
@@ -9647,10 +9952,10 @@
      "head": "David Shepherd"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fneha-chigurupati.11t-fwnhuddrf.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fneha-chigurupati.11t-fwnhuddrf.png&w=384&q=75",
      "alt": "Neha Chigurupati",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Neha Chigurupati",
       "Engineering"
@@ -9659,24 +9964,120 @@
      "head": "Saejoon Park"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmihika-mukherjee.0roxbdf3f3xee.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmihika-mukherjee.0roxbdf3f3xee.png&w=384&q=75",
      "alt": "Mihika Mukherjee",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Mihika Mukherjee",
+      "Engineering"
+     ],
+     "after": [],
+     "head": "Neha Chigurupati"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fportrait-placeholder%20copy.0j66t50gjm27l.jpg&w=384&q=75",
+     "alt": "Su Latt Yati",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Su Latt Yati",
+      "Engineering"
+     ],
+     "after": [],
+     "head": "Mihika Mukherjee"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fumang-sharma.00tflxa6eqnb8.png&w=384&q=75",
+     "alt": "Umang Sharma",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Umang Sharma",
+      "Engineering"
+     ],
+     "after": [],
+     "head": "Su Latt Yati"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fportrait-placeholder%20copy.0j66t50gjm27l.jpg&w=384&q=75",
+     "alt": "Arpi Abrahamian",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Arpi Abrahamian",
+      "Engineering"
+     ],
+     "after": [],
+     "head": "Umang Sharma"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fportrait-placeholder%20copy.0j66t50gjm27l.jpg&w=384&q=75",
+     "alt": "Yvonne Ye",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Yvonne Ye",
+      "Engineering"
+     ],
+     "after": [],
+     "head": "Arpi Abrahamian"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsriram-vaidhyanathan.0s1ze~yy-n-qu.png&w=384&q=75",
+     "alt": "Sriram Vaidhyanathan",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Sriram Vaidhyanathan",
+      "Engineering"
+     ],
+     "after": [],
+     "head": "Yvonne Ye"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fportrait-placeholder%20copy.0j66t50gjm27l.jpg&w=384&q=75",
+     "alt": "Jenny Goraczko",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Jenny Goraczko",
+      "Engineering"
+     ],
+     "after": [],
+     "head": "Sriram Vaidhyanathan"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fchloe-dewar.11kphf9-~rtms.png&w=384&q=75",
+     "alt": "Chloe Dewar",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Chloe Dewar",
+      "Engineering"
+     ],
+     "after": [],
+     "head": "Jenny Goraczko"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fportrait-placeholder%20copy.0j66t50gjm27l.jpg&w=384&q=75",
+     "alt": "Kyle Ciurczak",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Kyle Ciurczak",
       "Engineering"
      ],
      "after": [
       "Education & Advocacy Subteam"
      ],
-     "head": "Neha Chigurupati"
+     "head": "Chloe Dewar"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsarah-swee.0.o.eg8qu5on4.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsarah-swee.0.o.eg8qu5on4.png&w=384&q=75",
      "alt": "Sarah Swee",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Sarah Swee",
       "Education & Advocacy"
@@ -9685,10 +10086,10 @@
      "head": "Education & Advocacy Subteam"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdavid-han.15jwl0v490b4w.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdavid-han.15jwl0v490b4w.png&w=384&q=75",
      "alt": "David Han",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "David Han",
       "Education & Advocacy"
@@ -9697,10 +10098,10 @@
      "head": "Sarah Swee"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmorgan-ogata.05-rxh2zir2s0.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmorgan-ogata.05-rxh2zir2s0.png&w=384&q=75",
      "alt": "Morgan Ogata",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Morgan Ogata",
       "Education & Advocacy"
@@ -9709,10 +10110,10 @@
      "head": "David Han"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvanessa-hsieh.0bzw_.qungv3e.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fvanessa-hsieh.0bzw_.qungv3e.png&w=384&q=75",
      "alt": "Vanessa Chen Hsieh",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Vanessa Chen Hsieh",
       "Education & Advocacy"
@@ -9721,24 +10122,120 @@
      "head": "Morgan Ogata"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fneel-behari.0vvl5n27s.tk2.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fneel-behari.0vvl5n27s.tk2.png&w=384&q=75",
      "alt": "Neel Behari",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Neel Behari",
+      "Education & Advocacy"
+     ],
+     "after": [],
+     "head": "Vanessa Chen Hsieh"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsuri-wang.0wttr6jhz2ifg.png&w=384&q=75",
+     "alt": "Suri Wang",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Suri Wang",
+      "Education & Advocacy"
+     ],
+     "after": [],
+     "head": "Neel Behari"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fmeilissa-mclain.02iitrdsbzzd8.png&w=384&q=75",
+     "alt": "Meilissa McLain",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Meilissa McLain",
+      "Education & Advocacy"
+     ],
+     "after": [],
+     "head": "Suri Wang"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fcharvi-kanna.02pu_skvvqrse.png&w=384&q=75",
+     "alt": "Charvi Kanna",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Charvi Kanna",
+      "Education & Advocacy"
+     ],
+     "after": [],
+     "head": "Meilissa McLain"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsophia-chen.05czvt9tz_smq.png&w=384&q=75",
+     "alt": "Sophia Chen",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Sophia Chen",
+      "Education & Advocacy"
+     ],
+     "after": [],
+     "head": "Charvi Kanna"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fportrait-placeholder%20copy.0j66t50gjm27l.jpg&w=384&q=75",
+     "alt": "Korra Littwin",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Korra Littwin",
+      "Education & Advocacy"
+     ],
+     "after": [],
+     "head": "Sophia Chen"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fportrait-placeholder%20copy.0j66t50gjm27l.jpg&w=384&q=75",
+     "alt": "Soorya Krishnan",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Soorya Krishnan",
+      "Education & Advocacy"
+     ],
+     "after": [],
+     "head": "Korra Littwin"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fzaria-clair.0b.ep41q5x_v6.png&w=384&q=75",
+     "alt": "Zaria St. Clair",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Zaria St. Clair",
+      "Education & Advocacy"
+     ],
+     "after": [],
+     "head": "Soorya Krishnan"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fportrait-placeholder%20copy.0j66t50gjm27l.jpg&w=384&q=75",
+     "alt": "Sophia Park",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Sophia Park",
       "Education & Advocacy"
      ],
      "after": [
       "Business Subteam"
      ],
-     "head": "Vanessa Chen Hsieh"
+     "head": "Zaria St. Clair"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fariana-sanchez.0dzgnr8n707oz.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fariana-sanchez.0dzgnr8n707oz.png&w=384&q=75",
      "alt": "Ariana Sanchez",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Ariana Sanchez",
       "Business"
@@ -9747,10 +10244,10 @@
      "head": "Business Subteam"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscott-zinman.0fdh6nn0bux~g.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fscott-zinman.0fdh6nn0bux~g.png&w=384&q=75",
      "alt": "Scott Zinman",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Scott Zinman",
       "Business"
@@ -9759,10 +10256,10 @@
      "head": "Ariana Sanchez"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femmanuella-umoh.0h7ix67mc_bc4.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Femmanuella-umoh.0h7ix67mc_bc4.png&w=384&q=75",
      "alt": "Emmanuella Umoh",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Emmanuella Umoh",
       "Business"
@@ -9771,10 +10268,10 @@
      "head": "Scott Zinman"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbrian-xia.0c-wi_aogq4gp.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fbrian-xia.0c-wi_aogq4gp.png&w=384&q=75",
      "alt": "Brian Xia",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Brian Xia",
       "Business"
@@ -9783,12 +10280,72 @@
      "head": "Emmanuella Umoh"
     },
     {
-     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsonya-zheng.0noyb~hgowr2~.png&w=384&q=75&dpl=dpl_7y1QG9PSLnV3WvwPCz7YWtLeiv3R",
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fsonya-zheng.0noyb~hgowr2~.png&w=384&q=75",
      "alt": "Sonya Zheng",
      "w": 221,
-     "h": 313,
+     "h": 316,
      "lines": [
       "Sonya Zheng",
+      "Business"
+     ],
+     "after": [],
+     "head": "Brian Xia"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fportrait-placeholder%20copy.0j66t50gjm27l.jpg&w=384&q=75",
+     "alt": "Cindy Lin",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Cindy Lin",
+      "Business"
+     ],
+     "after": [],
+     "head": "Sonya Zheng"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftony-yuan.0x3efn-28_cv7.png&w=384&q=75",
+     "alt": "Tony Yuan",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Tony Yuan",
+      "Business"
+     ],
+     "after": [],
+     "head": "Cindy Lin"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fportrait-placeholder%20copy.0j66t50gjm27l.jpg&w=384&q=75",
+     "alt": "Veronica Chen",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Veronica Chen",
+      "Business"
+     ],
+     "after": [],
+     "head": "Tony Yuan"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ftristan-albano.15ms-c-15m6tx.png&w=384&q=75",
+     "alt": "Tristan Albano",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Tristan Albano",
+      "Business"
+     ],
+     "after": [],
+     "head": "Veronica Chen"
+    },
+    {
+     "src": "https://www.cornellassist.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fportrait-placeholder%20copy.0j66t50gjm27l.jpg&w=384&q=75",
+     "alt": "Mikayla Loh",
+     "w": 221,
+     "h": 316,
+     "lines": [
+      "Mikayla Loh",
       "Business"
      ],
      "after": [
@@ -9799,7 +10356,7 @@
       "Equal Education & Employment",
       "This organization is a registered student organization of Cornell University."
      ],
-     "head": "Brian Xia"
+     "head": "Tristan Albano"
     }
    ]
   }
@@ -13964,20 +14521,6 @@
      "head": "International"
     },
     {
-     "src": "https://ewbcornell.org/assets/img/members/kacper-kowalski.webp",
-     "alt": "Kacper Kowalski",
-     "w": 150,
-     "h": 150,
-     "lines": [
-      "Kacper Kowalski",
-      "Member",
-      "Civil Engineering",
-      "Class of 2028"
-     ],
-     "after": [],
-     "head": "International"
-    },
-    {
      "src": "https://ewbcornell.org/assets/img/members/abby-childs.webp",
      "alt": "Abby Childs",
      "w": 150,
@@ -13989,13 +14532,40 @@
       "Class of 2029",
       "LinkedIn"
      ],
-     "after": [
-      "EF",
+     "after": [],
+     "head": "International"
+    },
+    {
+     "src": "https://ewbcornell.org/assets/img/members/ethan-fisher-dayn.webp",
+     "alt": "Ethan Fisher-Dayn",
+     "w": 150,
+     "h": 150,
+     "lines": [
       "Ethan Fisher-Dayn",
       "Member",
       "Earth and Atmospheric Sciences",
       "Class of 2029",
       "LinkedIn"
+     ],
+     "after": [],
+     "head": "International"
+    },
+    {
+     "src": "https://ewbcornell.org/assets/img/members/chloe-scott.webp",
+     "alt": "Chloe Scott",
+     "w": 150,
+     "h": 150,
+     "lines": [
+      "Chloe Scott",
+      "Member",
+      "Chemical Engineering",
+      "Class of 2029",
+      "LinkedIn"
+     ],
+     "after": [
+      "Domestic",
+      "8 MEMBERS",
+      "Team page →"
      ],
      "head": "International"
     },
@@ -14115,7 +14685,7 @@
      ],
      "after": [
       "Digital Agriculture/Internet of Things",
-      "14 MEMBERS",
+      "13 MEMBERS",
       "Team page →"
      ],
      "head": "Domestic"
@@ -14237,12 +14807,12 @@
       "LinkedIn"
      ],
      "after": [
-      "BD",
-      "Boubakar Diallo",
+      "FM",
+      "Fatima Moizuddin",
       "Hardware Team",
-      "Electrical and Computer Engineering",
+      "Mechanical Engineering",
       "Class of 2028",
-      "FM"
+      "LinkedIn"
      ],
      "head": "Digital Agriculture/Internet of Things"
     },
@@ -14295,7 +14865,7 @@
      ],
      "after": [
       "Software",
-      "12 MEMBERS",
+      "14 MEMBERS",
       "Team page →"
      ],
      "head": "Digital Agriculture/Internet of Things"
@@ -14451,9 +15021,54 @@
       "Class of 2029",
       "LinkedIn"
      ],
+     "after": [],
+     "head": "Software"
+    },
+    {
+     "src": "https://ewbcornell.org/assets/img/members/roma-rangaswamy.webp",
+     "alt": "Roma Rangaswamy",
+     "w": 150,
+     "h": 150,
+     "lines": [
+      "Roma Rangaswamy",
+      "Member",
+      "Computer Science",
+      "Class of 2029",
+      "LinkedIn"
+     ],
+     "after": [],
+     "head": "Software"
+    },
+    {
+     "src": "https://ewbcornell.org/assets/img/members/karan-singh-madia.webp",
+     "alt": "Karan Singh Madia",
+     "w": 150,
+     "h": 150,
+     "lines": [
+      "Karan Singh Madia",
+      "Member",
+      "Computer Science",
+      "Class of 2029",
+      "LinkedIn"
+     ],
+     "after": [],
+     "head": "Software"
+    },
+    {
+     "src": "https://ewbcornell.org/assets/img/members/saranya-pammi.webp",
+     "alt": "Saranya Pammi",
+     "w": 150,
+     "h": 150,
+     "lines": [
+      "Saranya Pammi",
+      "Member",
+      "Computer Science",
+      "Class of 2029",
+      "LinkedIn"
+     ],
      "after": [
       "Business",
-      "4 MEMBERS",
+      "8 MEMBERS",
       "Team page →"
      ],
      "head": "Software"
@@ -14510,6 +15125,66 @@
       "Olexandr Popovych",
       "Member",
       "Applied Economics and Management",
+      "Class of 2029",
+      "LinkedIn"
+     ],
+     "after": [],
+     "head": "Business"
+    },
+    {
+     "src": "https://ewbcornell.org/assets/img/members/abby-ferrari.webp",
+     "alt": "Abby Ferrari",
+     "w": 150,
+     "h": 150,
+     "lines": [
+      "Abby Ferrari",
+      "Member",
+      "Statistics & Chemistry",
+      "Class of 2029",
+      "LinkedIn"
+     ],
+     "after": [],
+     "head": "Business"
+    },
+    {
+     "src": "https://ewbcornell.org/assets/img/members/samira-maria.webp",
+     "alt": "Samira Maria",
+     "w": 150,
+     "h": 150,
+     "lines": [
+      "Samira Maria",
+      "Member",
+      "Information Science, Systems, and Technology",
+      "Class of 2029",
+      "LinkedIn"
+     ],
+     "after": [],
+     "head": "Business"
+    },
+    {
+     "src": "https://ewbcornell.org/assets/img/members/raghav-singhal.webp",
+     "alt": "Raghav Singhal",
+     "w": 150,
+     "h": 150,
+     "lines": [
+      "Raghav Singhal",
+      "Member",
+      "Applied Economics and Management",
+      "Class of 2029",
+      "LinkedIn"
+     ],
+     "after": [],
+     "head": "Business"
+    },
+    {
+     "src": "https://ewbcornell.org/assets/img/members/greta-hasko.webp",
+     "alt": "Greta Hasko",
+     "w": 150,
+     "h": 150,
+     "lines": [
+      "Greta Hasko",
+      "Member",
+      "Computational Biology",
       "Class of 2029",
       "LinkedIn"
      ],
@@ -15823,7 +16498,7 @@
      "head": "Team Advisors"
     }
    ],
-   "error": "Locator.click: Timeout 8000ms exceeded.\nCall log:\nwaiting for get_by_text(\"Our Team\", exact=True).first\n  -   locator resolved to <a href=\"/team\">Our Team</a>\n  - attempting click action\n  -   waiting"
+   "error": "Locator.click: Timeout 8000ms exceeded.\nCall log:\nwaiting for get_by_text(\"Our Team\", exact=True).first\n"
   }
  },
  "ChemE Car": {
@@ -16382,515 +17057,576 @@
    "url": "https://cornellgeodata.com/#/members",
    "items": [
     {
-     "src": "https://cornellgeodata.com/members/orion.webp",
+     "src": "https://cornellgeodata.com/members/orion-600.webp?v=2026-27",
      "alt": "Orion Hoch",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Orion Hoch",
       "Co-Team Lead"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Leadership"
     },
     {
-     "src": "https://cornellgeodata.com/members/lenny.webp",
+     "src": "https://cornellgeodata.com/members/lenny-600.webp?v=2026-27",
      "alt": "Lenny Metlitsky",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Lenny Metlitsky",
       "Co-Team Lead"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Leadership"
     },
     {
-     "src": "https://cornellgeodata.com/members/david.webp",
+     "src": "https://cornellgeodata.com/members/david-600.webp?v=2026-27",
      "alt": "David Hysell",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "David Hysell",
       "Faculty Advisor"
      ],
      "after": [
-      "Air Team",
+      "Air team",
       "Atmospheric modeling, surveying, and forecasting."
      ],
-     "head": "Subteams"
+     "head": "Leadership"
     },
     {
-     "src": "https://cornellgeodata.com/members/dorin.webp",
+     "src": "https://cornellgeodata.com/members/dorin-600.webp?v=2026-27",
      "alt": "Dorin Kim",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Dorin Kim",
       "Subteam Lead"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Air team"
     },
     {
-     "src": "https://cornellgeodata.com/members/evelyn.webp",
+     "src": "https://cornellgeodata.com/members/evelyn-600.webp?v=2026-27",
      "alt": "Evelyn Keefe",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Evelyn Keefe",
       "Subteam Lead"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Air team"
     },
     {
-     "src": "https://cornellgeodata.com/members/alexander.webp",
+     "src": "https://cornellgeodata.com/members/alexander-600.webp?v=2026-27",
      "alt": "Alexander Cherny",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Alexander Cherny"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Air team"
     },
     {
-     "src": "https://cornellgeodata.com/members/jihan.webp",
+     "src": "https://cornellgeodata.com/members/jihan-600.webp?v=2026-27",
      "alt": "Jihan Bhuiyan",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Jihan Bhuiyan"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Air team"
     },
     {
-     "src": "https://cornellgeodata.com/members/kieran.webp",
+     "src": "https://cornellgeodata.com/members/kieran-600.webp?v=2026-27",
      "alt": "Kieran Mohindra-Green",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Kieran Mohindra-Green"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Air team"
     },
     {
-     "src": "https://cornellgeodata.com/members/simran.webp",
+     "src": "https://cornellgeodata.com/members/simran-600.webp?v=2026-27",
      "alt": "Simran LaBore",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Simran LaBore"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Air team"
     },
     {
-     "src": "https://cornellgeodata.com/members/lucy.webp",
+     "src": "https://cornellgeodata.com/members/lucy-600.webp?v=2026-27",
      "alt": "Lucy Alcoba",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Lucy Alcoba"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Air team"
     },
     {
-     "src": "https://cornellgeodata.com/members/priyanka.webp",
+     "src": "https://cornellgeodata.com/members/priyanka-600.webp?v=2026-27",
      "alt": "Priyanka Cingirikonda",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Priyanka Cingirikonda"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Air team"
     },
     {
-     "src": "https://cornellgeodata.com/members/jacques.webp",
+     "src": "https://cornellgeodata.com/members/jacques-600.webp?v=2026-27",
      "alt": "Jacques Dy",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Jacques Dy"
      ],
      "after": [
-      "Water Team",
+      "Iris Johnson",
+      "Water team",
       "Lake monitoring, waterway protection, and water-quality assessment."
      ],
-     "head": "Subteams"
+     "head": "Air team"
     },
     {
-     "src": "https://cornellgeodata.com/members/duke.webp",
+     "src": "https://cornellgeodata.com/members/duke-600.webp?v=2026-27",
      "alt": "Duke Gandin",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Duke Gandin",
       "Subteam Lead"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Water team"
     },
     {
-     "src": "https://cornellgeodata.com/members/hayden.webp",
+     "src": "https://cornellgeodata.com/members/hayden-600.webp?v=2026-27",
      "alt": "Hayden Fu",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Hayden Fu"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Water team"
     },
     {
-     "src": "https://cornellgeodata.com/members/sean.webp",
+     "src": "https://cornellgeodata.com/members/sean-600.webp?v=2026-27",
      "alt": "Sean Welker",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Sean Welker"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Water team"
     },
     {
-     "src": "https://cornellgeodata.com/members/henry.webp",
+     "src": "https://cornellgeodata.com/members/henry-600.webp?v=2026-27",
      "alt": "Xingjian (Henry) Mu",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Xingjian (Henry) Mu"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Water team"
     },
     {
-     "src": "https://cornellgeodata.com/members/lauren.webp",
+     "src": "https://cornellgeodata.com/members/lauren-600.webp?v=2026-27",
      "alt": "Lauren Rakov",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Lauren Rakov"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Water team"
     },
     {
-     "src": "https://cornellgeodata.com/members/mikiyas.webp",
+     "src": "https://cornellgeodata.com/members/mikiyas-600.webp?v=2026-27",
      "alt": "Mikiyas Asmamaw",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Mikiyas Asmamaw"
      ],
-     "after": [
-      "Rock Team",
-      "Remote sensing, soil biology, and geology."
-     ],
-     "head": "Subteams"
+     "after": [],
+     "head": "Water team"
     },
     {
-     "src": "https://cornellgeodata.com/members/aya.webp",
+     "src": "https://cornellgeodata.com/members/vivian-600.webp?v=2026-27",
+     "alt": "Vivian Huang",
+     "w": 239,
+     "h": 239,
+     "lines": [
+      "Vivian Huang"
+     ],
+     "after": [
+      "Woodford Pollach",
+      "Anna Malikov",
+      "Kim Garcia",
+      "Rock team",
+      "Remote sensing, soil biology, and geology."
+     ],
+     "head": "Water team"
+    },
+    {
+     "src": "https://cornellgeodata.com/members/aya-600.webp?v=2026-27",
      "alt": "Aya Saute",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Aya Saute",
       "Subteam Lead"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Rock team"
     },
     {
-     "src": "https://cornellgeodata.com/members/shubha.webp",
+     "src": "https://cornellgeodata.com/members/shubha-600.webp?v=2026-27",
      "alt": "Shubha Gautam",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Shubha Gautam",
       "Subteam Lead"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Rock team"
     },
     {
-     "src": "https://cornellgeodata.com/members/abhinav.webp",
+     "src": "https://cornellgeodata.com/members/abhinav-600.webp?v=2026-27",
      "alt": "Abhinav Jacobs",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Abhinav Jacobs"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Rock team"
     },
     {
-     "src": "https://cornellgeodata.com/members/janice.webp",
+     "src": "https://cornellgeodata.com/members/janice-600.webp?v=2026-27",
      "alt": "Janice Yohannan",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Janice Yohannan"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Rock team"
     },
     {
-     "src": "https://cornellgeodata.com/members/nick.webp",
+     "src": "https://cornellgeodata.com/members/nick-600.webp?v=2026-27",
      "alt": "Nick Spoto",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Nick Spoto"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Rock team"
     },
     {
-     "src": "https://cornellgeodata.com/members/sameer.webp",
+     "src": "https://cornellgeodata.com/members/sameer-600.webp?v=2026-27",
      "alt": "Sameer Nathawat",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Sameer Nathawat"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Rock team"
     },
     {
-     "src": "https://cornellgeodata.com/members/sophia.webp",
+     "src": "https://cornellgeodata.com/members/sophia-600.webp?v=2026-27",
      "alt": "Sophia Doyle",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Sophia Doyle"
      ],
-     "after": [
-      "Aidan Moodley"
-     ],
-     "head": "Subteams"
+     "after": [],
+     "head": "Rock team"
     },
     {
-     "src": "https://cornellgeodata.com/members/leah.webp",
+     "src": "https://cornellgeodata.com/members/aidan-600.webp?v=2026-27",
+     "alt": "Aidan Moodley",
+     "w": 239,
+     "h": 239,
+     "lines": [
+      "Aidan Moodley"
+     ],
+     "after": [],
+     "head": "Rock team"
+    },
+    {
+     "src": "https://cornellgeodata.com/members/leah-600.webp?v=2026-27",
      "alt": "Leah Tang",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Leah Tang"
      ],
-     "after": [
-      "Data Team",
-      "Machine learning, data management, and data analytics."
-     ],
-     "head": "Subteams"
+     "after": [],
+     "head": "Rock team"
     },
     {
-     "src": "https://cornellgeodata.com/members/rithya.webp",
+     "src": "https://cornellgeodata.com/members/alex-600.webp?v=2026-27",
+     "alt": "Alex Yu",
+     "w": 239,
+     "h": 239,
+     "lines": [
+      "Alex Yu"
+     ],
+     "after": [
+      "Data team",
+      "Machine learning, data management, and data analytics."
+     ],
+     "head": "Rock team"
+    },
+    {
+     "src": "https://cornellgeodata.com/members/rithya-600.webp?v=2026-27",
      "alt": "Rithya Sriram",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Rithya Sriram",
       "Subteam Lead"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Data team"
     },
     {
-     "src": "https://cornellgeodata.com/members/ashley.webp",
-     "alt": "Ashley Zhao",
-     "w": 214,
-     "h": 214,
-     "lines": [
-      "Ashley Zhao"
-     ],
-     "after": [],
-     "head": "Subteams"
-    },
-    {
-     "src": "https://cornellgeodata.com/members/christopher.webp",
+     "src": "https://cornellgeodata.com/members/christopher-600.webp?v=2026-27",
      "alt": "Christopher Au",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Christopher Au"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Data team"
     },
     {
-     "src": "https://cornellgeodata.com/members/adam.webp",
+     "src": "https://cornellgeodata.com/members/adam-600.webp?v=2026-27",
      "alt": "Adam Zachry",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Adam Zachry"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Data team"
     },
     {
-     "src": "https://cornellgeodata.com/members/joshua-soo.webp",
+     "src": "https://cornellgeodata.com/members/joshua-soo-600.webp?v=2026-27",
      "alt": "Joshua Soo",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Joshua Soo"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Data team"
     },
     {
-     "src": "https://cornellgeodata.com/members/jennifer.webp",
+     "src": "https://cornellgeodata.com/members/jennifer-600.webp?v=2026-27",
      "alt": "Jennifer Wang",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Jennifer Wang"
      ],
      "after": [
-      "Tech Team",
-      "Hardware production, electronic management, and CAD design."
+      "Erika Chiu"
      ],
-     "head": "Subteams"
+     "head": "Data team"
     },
     {
-     "src": "https://cornellgeodata.com/members/avinash.webp",
+     "src": "https://cornellgeodata.com/members/aayush-600.webp?v=2026-27",
+     "alt": "Aayush Bansod",
+     "w": 239,
+     "h": 239,
+     "lines": [
+      "Aayush Bansod"
+     ],
+     "after": [],
+     "head": "Data team"
+    },
+    {
+     "src": "https://cornellgeodata.com/members/lennox-600.webp?v=2026-27",
+     "alt": "Lennox Schmid",
+     "w": 239,
+     "h": 239,
+     "lines": [
+      "Lennox Schmid"
+     ],
+     "after": [
+      "Tech team",
+      "Hardware production, electronic management, and CAD design."
+     ],
+     "head": "Data team"
+    },
+    {
+     "src": "https://cornellgeodata.com/members/avinash-600.webp?v=2026-27",
      "alt": "Avinash Aravind",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Avinash Aravind",
       "Subteam Lead"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Tech team"
     },
     {
-     "src": "https://cornellgeodata.com/members/danna.webp",
+     "src": "https://cornellgeodata.com/members/danna-600.webp?v=2026-27",
      "alt": "Danna Acosta",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Danna Acosta"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Tech team"
     },
     {
-     "src": "https://cornellgeodata.com/members/jimmy.webp",
+     "src": "https://cornellgeodata.com/members/jimmy-600.webp?v=2026-27",
      "alt": "Jimmy Chen",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Jimmy Chen"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Tech team"
     },
     {
-     "src": "https://cornellgeodata.com/members/lindsey.webp",
+     "src": "https://cornellgeodata.com/members/lindsey-600.webp?v=2026-27",
      "alt": "Lindsey Paradise",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Lindsey Paradise"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Tech team"
     },
     {
-     "src": "https://cornellgeodata.com/members/suchit.webp",
+     "src": "https://cornellgeodata.com/members/suchit-600.webp?v=2026-27",
      "alt": "Suchit Basineni",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Suchit Basineni"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Tech team"
     },
     {
-     "src": "https://cornellgeodata.com/members/milan.webp",
+     "src": "https://cornellgeodata.com/members/milan-600.webp?v=2026-27",
      "alt": "Milan Grbovic",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Milan Grbovic"
      ],
      "after": [
-      "Business Team",
+      "Hendry Xu",
+      "Jason Zhang",
+      "Business team",
       "Sponsorships, partnerships, and events."
      ],
-     "head": "Subteams"
+     "head": "Tech team"
     },
     {
-     "src": "https://cornellgeodata.com/members/annika.webp",
+     "src": "https://cornellgeodata.com/members/annika-600.webp?v=2026-27",
      "alt": "Annika Malhotra",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Annika Malhotra",
       "Subteam Lead"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Business team"
     },
     {
-     "src": "https://cornellgeodata.com/members/averi.webp",
-     "alt": "Averi Lane",
-     "w": 214,
-     "h": 214,
-     "lines": [
-      "Averi Lane"
-     ],
-     "after": [],
-     "head": "Subteams"
-    },
-    {
-     "src": "https://cornellgeodata.com/members/joshua-kennedy.webp",
+     "src": "https://cornellgeodata.com/members/joshua-kennedy-600.webp?v=2026-27",
      "alt": "Joshua Kennedy",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Joshua Kennedy"
      ],
      "after": [],
-     "head": "Subteams"
+     "head": "Business team"
     },
     {
-     "src": "https://cornellgeodata.com/members/reece.webp",
-     "alt": "Reece Shiraishi",
-     "w": 214,
-     "h": 214,
-     "lines": [
-      "Reece Shiraishi"
-     ],
-     "after": [],
-     "head": "Subteams"
-    },
-    {
-     "src": "https://cornellgeodata.com/members/sophie.webp",
+     "src": "https://cornellgeodata.com/members/sophie-600.webp?v=2026-27",
      "alt": "Sophie Wang",
-     "w": 214,
-     "h": 214,
+     "w": 239,
+     "h": 239,
      "lines": [
       "Sophie Wang"
      ],
+     "after": [],
+     "head": "Business team"
+    },
+    {
+     "src": "https://cornellgeodata.com/members/austin-600.webp?v=2026-27",
+     "alt": "Austin Hollasch",
+     "w": 239,
+     "h": 239,
+     "lines": [
+      "Austin Hollasch"
+     ],
+     "after": [],
+     "head": "Business team"
+    },
+    {
+     "src": "https://cornellgeodata.com/members/michelle-600.webp?v=2026-27",
+     "alt": "Michelle Cheng",
+     "w": 239,
+     "h": 239,
+     "lines": [
+      "Michelle Cheng"
+     ],
+     "after": [],
+     "head": "Business team"
+    },
+    {
+     "src": "https://cornellgeodata.com/members/joyce-600.webp?v=2026-27",
+     "alt": "Joyce Tian",
+     "w": 239,
+     "h": 239,
+     "lines": [
+      "Joyce Tian"
+     ],
      "after": [
       "CU GeoData",
-      "Cornell University",
-      "Ithaca, NY",
       "Supported by",
       "Duffield College of Engineering",
-      "Dept. of Earth & Atmospheric Sciences"
+      "Dept. of Earth & Atmospheric Sciences",
+      "Cornell Project Team Program",
+      "Shen Fund for Social Impact"
      ],
-     "head": "Subteams"
+     "head": "Business team"
     }
    ]
   }
@@ -17823,11 +18559,11 @@
     },
     {
      "src": "https://www.cornellelectricvehicles.org/_next/image?url=%2Fteam%2Fcam-mezzacane.jpg&w=1920&q=75",
-     "alt": "Cam Mezzacane",
+     "alt": "Cam Mazzacane",
      "w": 286,
      "h": 286,
      "lines": [
-      "Cam Mezzacane",
+      "Cam Mazzacane",
       "Autonomy Lead",
       "CS/Math",
       "2028"
@@ -17847,7 +18583,7 @@
       "2029"
      ],
      "after": [],
-     "head": "Cam Mezzacane"
+     "head": "Cam Mazzacane"
     },
     {
      "src": "https://www.cornellelectricvehicles.org/_next/image?url=%2Fteam%2Flena-schapiro.jpg&w=1920&q=75",
@@ -18659,11 +19395,11 @@
    "items": [
     {
      "src": "https://www.cornellelectricvehicles.org/_next/image?url=%2Fteam%2Fcam-mezzacane.jpg&w=1920&q=75",
-     "alt": "Cam Mezzacane",
+     "alt": "Cam Mazzacane",
      "w": 286,
      "h": 286,
      "lines": [
-      "Cam Mezzacane",
+      "Cam Mazzacane",
       "Autonomy Lead",
       "CS/Math",
       "2028"
@@ -18685,7 +19421,7 @@
      "after": [
       "Members"
      ],
-     "head": "Cam Mezzacane"
+     "head": "Cam Mazzacane"
     },
     {
      "src": "https://www.cornellelectricvehicles.org/_next/image?url=%2Fteam%2Fsophia-tsang.jpg&w=1920&q=75",
@@ -20553,8 +21289,12 @@
       "Soraya Jabir"
      ],
      "after": [
-      "Copyright © 2025 Cornell Mars Rover. All rights reserved.",
-      "Equal Education & Employment"
+      "Copyright ©",
+      "2026",
+      "Cornell Mars Rover. All rights reserved.",
+      "Facebook",
+      "Instagram",
+      "LinkedIn"
      ],
      "head": "Neev Turakhia"
     }
@@ -20616,6 +21356,17 @@
      "head": "BUSINESS"
     },
     {
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Annie%20Zhang.jpg",
+     "alt": "Annie Zhang",
+     "w": 172,
+     "h": 229,
+     "lines": [
+      "Annie Zhang"
+     ],
+     "after": [],
+     "head": "BUSINESS"
+    },
+    {
      "src": "https://cornellrocketryteam.com/static/images/members-page/Dheeraj%20Thota.jpg",
      "alt": "Dheeraj Thota",
      "w": 172,
@@ -20627,56 +21378,34 @@
      "head": "BUSINESS"
     },
     {
-     "src": "https://cornellrocketryteam.com/static/images/members-page/Ethan%20Li.jpg",
-     "alt": "Ethan Li",
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Jasmine%20Shah.jpg",
+     "alt": "Jasmine Shah",
      "w": 172,
      "h": 229,
      "lines": [
-      "Ethan Li"
+      "Jasmine Shah"
      ],
      "after": [],
      "head": "BUSINESS"
     },
     {
-     "src": "https://cornellrocketryteam.com/static/images/members-page/Jenny%20Chen.jpg",
-     "alt": "Jenny Chen",
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Jolene%20Cai.jpg",
+     "alt": "Jolene Cai",
      "w": 172,
      "h": 229,
      "lines": [
-      "Jenny Chen"
+      "Jolene Cai"
      ],
      "after": [],
      "head": "BUSINESS"
     },
     {
-     "src": "https://cornellrocketryteam.com/static/images/members-page/Laiba%20Babar.jpg",
-     "alt": "Laiba Babar",
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Konrad%20Himmelreich.jpg",
+     "alt": "Konrad Himmelreich",
      "w": 172,
      "h": 229,
      "lines": [
-      "Laiba Babar"
-     ],
-     "after": [],
-     "head": "BUSINESS"
-    },
-    {
-     "src": "https://cornellrocketryteam.com/static/images/members-page/Mei%20Knight.jpg",
-     "alt": "Mei Knight",
-     "w": 172,
-     "h": 229,
-     "lines": [
-      "Mei Knight"
-     ],
-     "after": [],
-     "head": "BUSINESS"
-    },
-    {
-     "src": "https://cornellrocketryteam.com/static/images/members-page/Rebecca%20Hu.jpg",
-     "alt": "Rebecca Hu",
-     "w": 172,
-     "h": 229,
-     "lines": [
-      "Rebecca Hu"
+      "Konrad Himmelreich"
      ],
      "after": [
       "ELECTRICAL"
@@ -20708,12 +21437,45 @@
      "head": "ELECTRICAL"
     },
     {
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Advait%20Swaminathan.jpg",
+     "alt": "Advait Swaminathan",
+     "w": 172,
+     "h": 229,
+     "lines": [
+      "Advait Swaminathan"
+     ],
+     "after": [],
+     "head": "ELECTRICAL"
+    },
+    {
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Ethan%20Fuks.jpg",
+     "alt": "Ethan Fuks",
+     "w": 172,
+     "h": 229,
+     "lines": [
+      "Ethan Fuks"
+     ],
+     "after": [],
+     "head": "ELECTRICAL"
+    },
+    {
      "src": "https://cornellrocketryteam.com/static/images/members-page/Jack%20Ni.jpg",
      "alt": "Jack Ni",
      "w": 172,
      "h": 229,
      "lines": [
       "Jack Ni"
+     ],
+     "after": [],
+     "head": "ELECTRICAL"
+    },
+    {
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Jenny%20Dong.jpg",
+     "alt": "Jenny Dong",
+     "w": 172,
+     "h": 229,
+     "lines": [
+      "Jenny Dong"
      ],
      "after": [],
      "head": "ELECTRICAL"
@@ -20800,23 +21562,34 @@
      "head": "SOFTWARE"
     },
     {
-     "src": "https://cornellrocketryteam.com/static/images/members-page/Aly%20Nathoo.jpg",
-     "alt": "Aly Nathoo",
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Aidan%20Wang.jpg",
+     "alt": "Aidan Wang",
      "w": 172,
      "h": 229,
      "lines": [
-      "Aly Nathoo"
+      "Aidan Wang"
      ],
      "after": [],
      "head": "SOFTWARE"
     },
     {
-     "src": "https://cornellrocketryteam.com/static/images/members-page/Ben%20Zou.jpg",
-     "alt": "Ben Zou",
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Alex%20Grant.jpg",
+     "alt": "Alex Grant",
      "w": 172,
      "h": 229,
      "lines": [
-      "Ben Zou"
+      "Alex Grant"
+     ],
+     "after": [],
+     "head": "SOFTWARE"
+    },
+    {
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Cayden%20Shi.jpg",
+     "alt": "Cayden Shi",
+     "w": 172,
+     "h": 229,
+     "lines": [
+      "Cayden Shi"
      ],
      "after": [],
      "head": "SOFTWARE"
@@ -20861,6 +21634,17 @@
      "h": 229,
      "lines": [
       "Nandini Venkatesh"
+     ],
+     "after": [],
+     "head": "SOFTWARE"
+    },
+    {
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Suhana%20Kumar.jpg",
+     "alt": "Suhana Kumar",
+     "w": 172,
+     "h": 229,
+     "lines": [
+      "Suhana Kumar"
      ],
      "after": [
       "PROPULSION"
@@ -20949,7 +21733,7 @@
      "src": "https://cornellrocketryteam.com/static/images/members-page/Ethan%20Wang.jpg",
      "alt": "Ethan Wang",
      "w": 172,
-     "h": 230,
+     "h": 229,
      "lines": [
       "Ethan Wang"
      ],
@@ -20979,12 +21763,12 @@
      "head": "PROPULSION"
     },
     {
-     "src": "https://cornellrocketryteam.com/static/images/members-page/Rohan%20Sonakya.jpg",
-     "alt": "Rohan Sonakya",
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Tatva%20Kabat.jpg",
+     "alt": "Tatva Kabat",
      "w": 172,
      "h": 229,
      "lines": [
-      "Rohan Sonakya"
+      "Tatva Kabat"
      ],
      "after": [
       "RECOVERY AND PAYLOAD"
@@ -21060,12 +21844,34 @@
      "head": "RECOVERY AND PAYLOAD"
     },
     {
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Chris%20Yun.jpg",
+     "alt": "Chris Yun",
+     "w": 172,
+     "h": 229,
+     "lines": [
+      "Chris Yun"
+     ],
+     "after": [],
+     "head": "RECOVERY AND PAYLOAD"
+    },
+    {
      "src": "https://cornellrocketryteam.com/static/images/members-page/Declan%20Wright.jpg",
      "alt": "Declan Wright",
      "w": 172,
      "h": 229,
      "lines": [
       "Declan Wright"
+     ],
+     "after": [],
+     "head": "RECOVERY AND PAYLOAD"
+    },
+    {
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Juno%20van%20der%20Hoeven.jpg",
+     "alt": "Juno van der Hoeven",
+     "w": 172,
+     "h": 229,
+     "lines": [
+      "Juno van der Hoeven"
      ],
      "after": [],
      "head": "RECOVERY AND PAYLOAD"
@@ -21119,6 +21925,28 @@
      "head": "STRUCTURES"
     },
     {
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Bo%20Huang.jpg",
+     "alt": "Bo Huang",
+     "w": 172,
+     "h": 229,
+     "lines": [
+      "Bo Huang"
+     ],
+     "after": [],
+     "head": "STRUCTURES"
+    },
+    {
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Ishaan%20Padmawar.jpg",
+     "alt": "Ishaan Padmawar",
+     "w": 172,
+     "h": 229,
+     "lines": [
+      "Ishaan Padmawar"
+     ],
+     "after": [],
+     "head": "STRUCTURES"
+    },
+    {
      "src": "https://cornellrocketryteam.com/static/images/members-page/Joseph%20D'Arcangelo.jpg",
      "alt": "Joseph D'Arcangelo",
      "w": 172,
@@ -21136,6 +21964,17 @@
      "h": 229,
      "lines": [
       "Langston Johnson"
+     ],
+     "after": [],
+     "head": "STRUCTURES"
+    },
+    {
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Lauren%20Bough.jpg",
+     "alt": "Lauren Bough",
+     "w": 172,
+     "h": 229,
+     "lines": [
+      "Lauren Bough"
      ],
      "after": [],
      "head": "STRUCTURES"
@@ -21185,12 +22024,12 @@
      "head": "STRUCTURES"
     },
     {
-     "src": "https://cornellrocketryteam.com/static/images/members-page/Sanithu%20Kethaka%20Parattu%20Mohottige.jpg",
-     "alt": "Sanithu Kethaka Parattu Mohottige",
+     "src": "https://cornellrocketryteam.com/static/images/members-page/Sarah%20Hong.jpg",
+     "alt": "Sarah Hong",
      "w": 172,
      "h": 229,
      "lines": [
-      "Sanithu Kethaka Parattu Mohottige"
+      "Sarah Hong"
      ],
      "after": [
       "Site Map",
@@ -24670,7 +25509,7 @@
      "head": "Business Team Members"
     },
     {
-     "src": "https://www.cornellnexus.com/headshots/placeholder.jpg",
+     "src": "https://www.cornellnexus.com/headshots/Elizabeth_Zhuge.jpg",
      "alt": "Elizabeth Zhuge, Cornell Nexus team member",
      "w": 225,
      "h": 300,
@@ -24682,7 +25521,7 @@
      "head": "Business Team Members"
     },
     {
-     "src": "https://www.cornellnexus.com/headshots/placeholder.jpg",
+     "src": "https://www.cornellnexus.com/headshots/Hudson_Friedman.jpg",
      "alt": "Hudson Friedman, Cornell Nexus team member",
      "w": 225,
      "h": 300,
@@ -24708,7 +25547,7 @@
       "Explore",
       "Home",
       "About",
-      "Team"
+      "Progress"
      ],
      "head": "Business Team Members"
     }
